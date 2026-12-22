@@ -225,6 +225,14 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 .contact .btn.main{background:#fff;color:#14113f}.contact .btn.main:hover{background:#d9d7ff}
 .contact .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
 .contact .mail{display:inline-block;margin-top:26px;color:#e8e6ff}
+.cform{max-width:640px;margin:40px auto 0;text-align:left;display:grid;gap:14px}
+.cform .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#e8e6ff}
+.cform input,.cform textarea{width:100%;min-height:46px;padding:12px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font:16px Inter,sans-serif;resize:vertical}
+.cform input::placeholder,.cform textarea::placeholder{color:#c9c6f5}
+.cform .btn{justify-self:start}
+.cform small{color:#d4d2f5;font-size:14px;min-height:1.2em}
+@media(max-width:560px){.cform .two{grid-template-columns:1fr}}
 .save{max-width:520px;margin:46px auto 0;padding-top:34px;border-top:1px solid rgba(255,255,255,.25)}
 .save p{font:600 17px Poppins,sans-serif;margin:0 0 14px;color:#fff}
 .save small{display:block;margin-top:12px;color:#d4d2f5;font-size:14px;min-height:1.2em}
@@ -237,7 +245,15 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
       <a class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
       <a class="btn ghost" href="cv.pdf" download="CV-Sullyvan-Tremor.pdf">Télécharger mon CV</a>
     </div>
-    <a class="mail" href="mailto:tremor.sullyvan.pro@gmail.com">tremor.sullyvan.pro@gmail.com</a>
+    <form class="cform" id="cform">
+      <div class="two">
+        <label>Nom<input id="c-nom" name="nom" type="text" autocomplete="name" required></label>
+        <label>E-mail<input id="c-email" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>Votre projet<textarea id="c-msg" name="message" rows="5" required placeholder="Contexte, besoin, délais…"></textarea></label>
+      <button class="btn main" type="submit">Envoyer le message</button>
+      <small id="cmsg" role="status"></small>
+    </form>
     <div class="save">
       <p>Gardez mon adresse sous la main</p>
       <button class="btn main" id="copymail" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Enregistrer mon mail</button>
@@ -248,12 +264,14 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 
 <style>
 footer{background:var(--night);color:#a9a6d6;padding:40px 0 30px}
+footer .label{font-size:14px;margin:0 0 16px;color:#a9a6d6}
 .marquee{overflow:hidden;padding:6px 0 34px;border-bottom:1px solid rgba(183,179,255,.18);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.track{display:flex;align-items:center;gap:72px;width:max-content;animation:defile 32s linear infinite}
+.track{display:flex;align-items:center;gap:20px;width:max-content;animation:defile 32s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
-.track img{height:40px;width:auto;flex:none;opacity:.85;transition:opacity .3s}
+.track span{flex:none;display:grid;place-items:center;width:170px;height:76px;padding:12px 18px;background:#fff;border-radius:16px}
+.track img{max-height:48px;max-width:100%;width:auto;height:auto;opacity:.92;transition:opacity .3s}
 .track img:hover{opacity:1}
-@keyframes defile{to{transform:translateX(calc(-50% - 36px))}}
+@keyframes defile{to{transform:translateX(calc(-50% - 10px))}}
 @media (prefers-reduced-motion:reduce){.track{flex-wrap:wrap;width:auto;justify-content:center;gap:28px 48px}.track [aria-hidden]{display:none}}
 footer .base{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;justify-content:space-between;padding-top:24px;font-size:14px}
 footer .social{display:flex;align-items:center;gap:12px}
@@ -264,8 +282,9 @@ footer .top-link{color:#a9a6d6}
 </style>
 <footer>
   <div class="wrap">
+    <p class="label">Ils m'ont fait confiance</p>
     <div class="marquee" aria-label="Entreprises pour lesquelles j'ai travaillé">
-      <div class="track"><img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72"><img src="logo-orpea.png" alt="ORPEA" width="150" height="72"><img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72"><img src="logo-ga.png" alt="GA Smart Building" width="175" height="72"><img src="logo-bergerlevrault.png" alt="Berger-Levrault" width="192" height="64"><img src="logo-twelv.png" alt="Twelv" width="120" height="41"><img src="logo-finvens.png" alt="Finvens" width="120" height="30"><img src="logo-alterna.png" alt="" aria-hidden="true" width="187" height="72"><img src="logo-orpea.png" alt="" aria-hidden="true" width="150" height="72"><img src="logo-innovatm.png" alt="" aria-hidden="true" width="122" height="72"><img src="logo-ga.png" alt="" aria-hidden="true" width="175" height="72"><img src="logo-bergerlevrault.png" alt="" aria-hidden="true" width="192" height="64"><img src="logo-twelv.png" alt="" aria-hidden="true" width="120" height="41"><img src="logo-finvens.png" alt="" aria-hidden="true" width="120" height="30"></div>
+      <div class="track"><span><img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72"></span><span><img src="logo-orpea.png" alt="ORPEA" width="150" height="72"></span><span><img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72"></span><span><img src="logo-ga.png" alt="GA Smart Building" width="175" height="72"></span><span><img src="logo-bergerlevrault.png" alt="Berger-Levrault" width="192" height="64"></span><span><img src="logo-twelv.png" alt="Twelv" width="120" height="41"></span><span><img src="logo-finvens.png" alt="Finvens" width="120" height="30"></span><span aria-hidden="true"><img src="logo-alterna.png" alt="" width="187" height="72"></span><span aria-hidden="true"><img src="logo-orpea.png" alt="" width="150" height="72"></span><span aria-hidden="true"><img src="logo-innovatm.png" alt="" width="122" height="72"></span><span aria-hidden="true"><img src="logo-ga.png" alt="" width="175" height="72"></span><span aria-hidden="true"><img src="logo-bergerlevrault.png" alt="" width="192" height="64"></span><span aria-hidden="true"><img src="logo-twelv.png" alt="" width="120" height="41"></span><span aria-hidden="true"><img src="logo-finvens.png" alt="" width="120" height="30"></span></div>
     </div>
     <div class="base">
       <span>© 2027 Sullyvan Tremor</span>
@@ -311,6 +330,13 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
 new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:['data-theme']});
 paint();
 
+document.getElementById('cform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=i=>document.getElementById(i).value.trim();
+  const body=encodeURIComponent(`${v('c-msg')}\n\n${v('c-nom')}\n${v('c-email')}`);
+  location.href=`mailto:tremor.sullyvan.pro@gmail.com?subject=${encodeURIComponent('Projet - '+v('c-nom'))}&body=${body}`;
+  document.getElementById('cmsg').textContent='Votre messagerie s\'ouvre avec le message prêt : il ne reste qu\'à cliquer sur Envoyer.';
+});
 document.getElementById('copymail').addEventListener('click',async()=>{
   const m=document.getElementById('savemsg'),addr='tremor.sullyvan.pro@gmail.com';
   try{await navigator.clipboard.writeText(addr);m.textContent='Adresse copiée : '+addr}
@@ -333,5 +359,6 @@ const ro=new ResizeObserver(()=>{size();if(still)draw()});ro.observe(cv);
 size();draw();
 }
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
