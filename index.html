@@ -225,10 +225,7 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 .contact .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
 .contact .mail{display:inline-block;margin-top:26px;color:#e8e6ff}
 .save{max-width:520px;margin:46px auto 0;padding-top:34px;border-top:1px solid rgba(255,255,255,.25)}
-.save label{display:block;font:600 17px Poppins,sans-serif;margin-bottom:14px}
-.save form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.save input{flex:1 1 240px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;font:16px Inter,sans-serif}
-.save input::placeholder{color:#c9c6f5}
+.save p{font:600 17px Poppins,sans-serif;margin:0 0 14px;color:#fff}
 .save small{display:block;margin-top:12px;color:#d4d2f5;font-size:14px;min-height:1.2em}
 </style>
 <section class="contact" id="contact">
@@ -243,11 +240,8 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
     </div>
     <a class="mail" href="mailto:tremor.sullyvan.pro@gmail.com">tremor.sullyvan.pro@gmail.com</a>
     <div class="save">
-      <label for="email">Laissez votre e-mail, je vous recontacte</label>
-      <form id="saveform">
-        <input id="email" name="email" type="email" required autocomplete="email" placeholder="vous@entreprise.fr">
-        <button class="btn main" type="submit">Enregistrer mon mail</button>
-      </form>
+      <p>Gardez mon adresse sous la main</p>
+      <button class="btn main" id="copymail" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Enregistrer mon mail</button>
       <small id="savemsg" role="status"></small>
     </div>
   </div>
@@ -313,12 +307,10 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
 new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:['data-theme']});
 paint();
 
-document.getElementById('saveform').addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=document.getElementById('email').value.trim();
-  const body=encodeURIComponent(`Bonjour Sullyvan,\n\nJe souhaite être recontacté à cette adresse : ${v}\n`);
-  location.href=`mailto:tremor.sullyvan.pro@gmail.com?subject=${encodeURIComponent('Prise de contact depuis votre portfolio')}&body=${body}`;
-  document.getElementById('savemsg').textContent='Votre messagerie s\'ouvre avec un message prêt à envoyer. Il ne reste qu\'à cliquer sur Envoyer.';
+document.getElementById('copymail').addEventListener('click',async()=>{
+  const m=document.getElementById('savemsg'),addr='tremor.sullyvan.pro@gmail.com';
+  try{await navigator.clipboard.writeText(addr);m.textContent='Adresse copiée : '+addr}
+  catch(e){m.textContent='Copiez cette adresse : '+addr}
 });
 
 const cv=document.getElementById('net'),ctx=cv.getContext('2d');
