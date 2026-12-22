@@ -235,8 +235,6 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
     <div class="cta">
       <a class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
       <a class="btn ghost" href="cv.pdf" download="CV-Sullyvan-Tremor.pdf">Télécharger mon CV</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/sully-tremor">GitHub</a>
     </div>
     <a class="mail" href="mailto:tremor.sullyvan.pro@gmail.com">tremor.sullyvan.pro@gmail.com</a>
     <div class="save">
@@ -248,28 +246,33 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 </section>
 
 <style>
-footer{background:var(--night);color:#a9a6d6;padding:44px 0 30px}
-footer .trust{display:flex;flex-wrap:wrap;align-items:center;gap:22px 40px;padding-bottom:30px;border-bottom:1px solid rgba(183,179,255,.18)}
-footer .trust small{font-size:14px;width:100%}
-footer .trust img{height:34px;width:auto;opacity:.8}
-footer .trust b{font:600 16px Poppins,sans-serif;color:#d9d7ff;opacity:.8}
-footer .base{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-top:24px;font-size:14px}
-footer .base div{display:flex;gap:22px}
-footer a{color:#d9d7ff}
+footer{background:var(--night);color:#a9a6d6;padding:40px 0 30px}
+.marquee{overflow:hidden;padding:6px 0 34px;border-bottom:1px solid rgba(183,179,255,.18);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;align-items:center;gap:72px;width:max-content;animation:defile 32s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track img{height:40px;width:auto;flex:none;opacity:.85;transition:opacity .3s}
+.track img:hover{opacity:1}
+@keyframes defile{to{transform:translateX(calc(-50% - 36px))}}
+@media (prefers-reduced-motion:reduce){.track{flex-wrap:wrap;width:auto;justify-content:center;gap:28px 48px}.track [aria-hidden]{display:none}}
+footer .base{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;justify-content:space-between;padding-top:24px;font-size:14px}
+footer .social{display:flex;align-items:center;gap:12px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(183,179,255,.25);color:#e8e6ff;text-decoration:none}
+footer .social a:hover{border-color:#b7b3ff}
+footer .social svg{width:20px;height:20px}
+footer .top-link{color:#a9a6d6}
 </style>
 <footer>
   <div class="wrap">
-    <div class="trust">
-      <small>Ils m'ont fait confiance</small>
-      <img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72">
-      <img src="logo-orpea.png" alt="ORPEA" width="150" height="72">
-      <img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72">
-      <img src="logo-ga.png" alt="GA Smart Building" width="175" height="72">
-      <b>Berger-Levrault</b><b>Twelv</b><b>Finvens</b>
+    <div class="marquee" aria-label="Entreprises pour lesquelles j'ai travaillé">
+      <div class="track"><img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72"><img src="logo-orpea.png" alt="ORPEA" width="150" height="72"><img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72"><img src="logo-ga.png" alt="GA Smart Building" width="175" height="72"><img src="logo-bergerlevrault.png" alt="Berger-Levrault" width="192" height="64"><img src="logo-twelv.png" alt="Twelv" width="120" height="41"><img src="logo-finvens.png" alt="Finvens" width="120" height="30"><img src="logo-alterna.png" alt="" aria-hidden="true" width="187" height="72"><img src="logo-orpea.png" alt="" aria-hidden="true" width="150" height="72"><img src="logo-innovatm.png" alt="" aria-hidden="true" width="122" height="72"><img src="logo-ga.png" alt="" aria-hidden="true" width="175" height="72"><img src="logo-bergerlevrault.png" alt="" aria-hidden="true" width="192" height="64"><img src="logo-twelv.png" alt="" aria-hidden="true" width="120" height="41"><img src="logo-finvens.png" alt="" aria-hidden="true" width="120" height="30"></div>
     </div>
     <div class="base">
       <span>© 2027 Sullyvan Tremor</span>
-      <div><a href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a><a href="https://github.com/sully-tremor">GitHub</a><a href="#top">Haut de page</a></div>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/sullyvan-tremor"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0A66C2"/><rect x="7" y="12.5" width="4" height="12.5" fill="#fff"/><circle cx="9" cy="8.3" r="2.4" fill="#fff"/><path fill="#fff" d="M14 12.5h3.8v1.8c.6-1.1 2-2.1 4-2.1 3.9 0 4.4 2.6 4.4 5.8V25h-4v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V25H14z"/></svg>LinkedIn</a>
+        <a href="https://github.com/sully-tremor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+        <a class="top-link" href="#top">Haut de page</a>
+      </div>
     </div>
   </div>
 </footer>
