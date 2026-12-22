@@ -3,25 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sullyvan Tremor — Senior Software Engineer</title>
-<meta name="claude:search" content="Portfolio personnel d'un Senior Software Engineer freelance basé à Toulouse. La page présente son expertise front, back et cloud, son parcours de missions, ses certifications, sa formation et un lien pour réserver un créneau. Fond indigo profond avec un réseau de points animé, typographie Poppins. Site vitrine de développeur, CV en ligne.">
-<meta name="description" content="Sullyvan Tremor, Senior Software Engineer freelance à Toulouse : Angular, AWS serverless, Terraform, tests automatisés.">
+<title>Sullyvan Tremor — Développeur full stack</title>
+<meta name="claude:search" content="Portfolio personnel d'un développeur full stack freelance basé à Toulouse. La page présente son accompagnement, son expertise, son parcours de missions, ses certifications, sa formation, une FAQ, un lien pour réserver un créneau et télécharger son CV. Mode jour et mode nuit, réseau de points animé, typographie Poppins. Site vitrine de développeur, CV en ligne.">
+<meta name="description" content="Sullyvan Tremor, développeur full stack freelance à Toulouse : applications web sur mesure, de l'idée à la production.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('theme');if(t&&!document.documentElement.dataset.theme)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{color-scheme:dark;--night:#08072a;--deep:#100d45;--indigo:#3b32d9;--peri:#b7b3ff;--ink:#f3f2ff;--mute:#a9a6d6;--line:rgba(183,179,255,.18)}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08072a);--alt:light-dark(#f2f1ff,#100d45);--ink:light-dark(#14113f,#f3f2ff);--mute:light-dark(#57538c,#a9a6d6);
+--text:light-dark(#2c2963,#dcdaf7);--accent:light-dark(#3b32d9,#b7b3ff);--line:light-dark(rgba(59,50,217,.16),rgba(183,179,255,.18));
+--card:light-dark(#ffffff,rgba(255,255,255,.035));--chip:light-dark(#ecebff,rgba(255,255,255,.08));
+--indigo:#3b32d9;--night:#08072a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--night);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.08;margin:0;font-weight:700}
 h2{font-size:clamp(30px,4.4vw,48px)}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px/1 Inter,sans-serif;text-decoration:none;transition:background .2s,color .2s}
-.btn.main{background:var(--ink);color:var(--deep)}.btn.main:hover{background:var(--peri)}
-.btn.ghost{border:1.5px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--peri)}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--peri);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;font:600 15px/1 Inter,sans-serif;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.btn.main{background:var(--ink);color:var(--bg)}.btn.main:hover{background:var(--indigo);color:#fff}
+.btn.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--accent)}
+.btn svg{width:18px;height:18px;flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -29,16 +36,18 @@ section{padding:96px 0}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:10;background:rgba(8,7,42,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .logo{font:700 18px Poppins,sans-serif;text-decoration:none;margin-right:auto}
-.logo span{color:var(--peri)}
-nav .links{display:flex;gap:24px;font-size:15px}
-nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var(--ink)}
-nav .btn{min-height:40px;padding:0 16px;font-size:14px}
-@media(max-width:820px){nav .links{display:none}}@media(max-width:480px){nav .btn{display:none}}
+.logo span{color:var(--accent)}
+nav.top .links{display:flex;gap:24px;font-size:15px}
+nav.top .links a{text-decoration:none;color:var(--mute)}nav.top .links a:hover{color:var(--ink)}
+nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
+#theme{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
+#theme svg{width:20px;height:20px}
+@media(max-width:860px){nav.top .links{display:none}}@media(max-width:520px){nav.top .btn.main{display:none}}
 </style>
-<nav>
+<nav class="top">
   <div class="wrap">
     <a class="logo" href="#top">Sullyvan <span>Tremor</span></a>
     <div class="links">
@@ -47,26 +56,23 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
       <a href="#certifications">Certifs</a>
       <a href="#contact">Contact</a>
     </div>
+    <button id="theme" type="button" aria-label="Activer le mode nuit"></button>
     <a class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
   </div>
 </nav>
 
 <style>
-.hero{position:relative;padding:0;background:linear-gradient(180deg,var(--deep),var(--night));overflow:hidden}
-#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-.hero>.wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center;min-height:min(86vh,760px);padding-top:56px;padding-bottom:72px}
-.dispo{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--peri);margin-bottom:26px}
-.dispo i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18)}
-.hero h1{font-size:clamp(40px,6.4vw,78px);letter-spacing:-.02em}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:560px;margin:26px 0 34px}
+.hero{position:relative;padding:0;background:linear-gradient(180deg,var(--alt),var(--bg));overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero>.wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center;min-height:min(86vh,740px);padding-top:56px;padding-bottom:72px}
+.dispo{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--accent);margin-bottom:26px;background:var(--card)}
+.dispo i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.hero h1{font-size:clamp(40px,6.2vw,76px);letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:580px;margin:26px 0 34px}
 .cta{display:flex;flex-wrap:wrap;gap:14px}
 .portrait{position:relative;isolation:isolate;justify-self:center;width:min(100%,380px)}
 .portrait img{display:block;width:100%;aspect-ratio:440/509;object-fit:cover;border-radius:200px 200px 28px 28px;border:1px solid var(--line)}
 .portrait::before{content:"";position:absolute;inset:-14px -14px 22px 22px;border-radius:210px 210px 32px 32px;background:var(--indigo);z-index:-1}
-.trust{position:relative;border-top:1px solid var(--line)}
-.trust .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px;padding-top:26px;padding-bottom:26px}
-.trust small{color:var(--mute);font-size:14px}
-.trust b{font:600 17px Poppins,sans-serif;color:#d9d7ff;opacity:.85}
 @media(max-width:820px){.hero>.wrap{grid-template-columns:1fr;min-height:0;gap:40px;padding-top:40px}.portrait{width:min(60%,260px);order:-1}}
 </style>
 <header class="hero" id="top">
@@ -74,29 +80,24 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
   <div class="wrap">
     <div>
       <div class="dispo"><i></i>Disponible en freelance · Toulouse et à distance</div>
-      <h1>Vous cherchez un dév full stack ?</h1>
-      <p class="lead">Je conçois et fais évoluer des applications web sur mesure, de l'idée jusqu'à la mise en production, avec des équipes produit comme en autonomie. Plus de 6&nbsp;ans de missions, de la start-up au grand groupe.</p>
+      <h1>Vous cherchez un développeur full stack ?</h1>
+      <p class="lead">Je vous accompagne dans la création de vos applications sur mesure, de l'idée jusqu'à la mise en production, en renfort de votre équipe produit ou en autonomie. Fort de 6&nbsp;années en ESN, aux côtés d'experts techniques avec qui j'ai collaboré.</p>
       <div class="cta">
         <a class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
-        <a class="btn ghost" href="#parcours">Voir mon parcours</a>
+        <a class="btn ghost" href="cv.pdf" download="CV-Sullyvan-Tremor.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Télécharger mon CV</a>
       </div>
     </div>
     <div class="portrait"><img src="portrait.jpg" alt="Portrait de Sullyvan Tremor" width="440" height="509"></div>
-  </div>
-  <div class="trust">
-    <div class="wrap">
-      <small>Ils m'ont fait confiance</small>
-      <b>Alterna énergie</b><b>ORPEA</b><b>Innov'ATM</b><b>GA Smart Building</b><b>Berger-Levrault</b><b>Twelv</b><b>Finvens</b>
-    </div>
   </div>
 </header>
 
 <style>
 .about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
-.about p{margin:0 0 18px;font-size:17px;color:#dcdaf7;max-width:640px}
+.about p{margin:0 0 18px;font-size:17px;color:var(--text);max-width:640px}
+.about p b{color:var(--ink)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:30px}
-.facts div{background:var(--night);padding:20px}
-.facts strong{display:block;font:700 30px Poppins,sans-serif;color:var(--peri)}
+.facts div{background:var(--bg);padding:20px}
+.facts strong{display:block;font:700 30px Poppins,sans-serif;color:var(--accent)}
 .facts span{font-size:14px;color:var(--mute)}
 @media(max-width:820px){.about .wrap{grid-template-columns:1fr;gap:24px}.facts{grid-template-columns:1fr}}
 </style>
@@ -104,10 +105,11 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
   <div class="wrap">
     <h2>Faisons connaissance</h2>
     <div>
-      <p>Diplômé d'un Master en architecture et ingénierie du logiciel et du web à l'Université de Montpellier, j'enchaîne les missions de conseil depuis 2020. J'ai démarré aux côtés d'un développeur senior, puis j'ai pris le rôle de lead developer chez ORPEA, avant de passer plus de quatre ans sur la plateforme B2B d'Alterna énergie.</p>
-      <p>Ce qui me plaît&nbsp;: comprendre un métier, puis le traduire en une architecture propre et testée. Clean code, architecture hexagonale, TDD et CI/CD font partie de ma façon de travailler, tout comme l'IA au quotidien pour documenter, revoir et livrer plus vite.</p>
+      <p>Je suis basé à Toulouse et je travaille aussi bien sur site qu'à distance, en full remote ou en hybride. J'ai évolué au sein de grandes équipes produit, avec PM, PO, PPO, QA, designer, scrum master et cinq développeurs, comme en totale autonomie.</p>
+      <p><b>Ce qui me plaît&nbsp;:</b> comprendre un métier puis le traduire en une architecture propre et testée, utiliser des technologies modernes, et développer mes connaissances autant que les partager.</p>
+      <p><b>Ce que j'aime&nbsp;:</b> une mission dans laquelle je m'investis pleinement, sans compter mes heures.</p>
       <div class="facts">
-        <div><strong>6+ ans</strong><span>de missions de conseil</span></div>
+        <div><strong>6 ans</strong><span>en ESN, en mission chez les clients</span></div>
         <div><strong>8</strong><span>missions, du POC à la plateforme en production</span></div>
         <div><strong>2</strong><span>certifications cloud, AWS et Google Cloud</span></div>
       </div>
@@ -116,44 +118,44 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 </section>
 
 <style>
-.expertise{background:var(--deep)}
+.expertise{background:var(--alt)}
 .expertise h2{margin-bottom:12px}
 .expertise .intro{color:var(--mute);margin:0 0 44px;max-width:620px;font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.skill{padding:30px;border-radius:22px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
-.skill.big{grid-column:span 2;background:var(--indigo);border-color:transparent}
+.skill{padding:30px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.skill.big{grid-column:span 2;background:var(--indigo);border-color:transparent;color:#fff}
 .skill h3{font-size:24px;margin-bottom:10px}
-.skill p{margin:0 0 20px;color:#d4d2f5}
+.skill p{margin:0 0 20px;color:var(--text)}
 .skill.big p{color:#e8e6ff;max-width:720px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{padding:6px 12px;border-radius:999px;font-size:14px;background:rgba(255,255,255,.08);border:1px solid var(--line)}
+.tags span{padding:6px 12px;border-radius:999px;font-size:14px;background:var(--chip);border:1px solid var(--line)}
 .skill.big .tags span{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.25)}
 @media(max-width:820px){.grid{grid-template-columns:1fr}.skill.big{grid-column:auto}}
 </style>
 <section class="expertise" id="expertise">
   <div class="wrap">
     <h2>Ce que je fais pour vous</h2>
-    <p class="intro">Un profil fullstack, avec une spécialité&nbsp;: les plateformes cloud serverless, de l'infrastructure jusqu'à l'écran.</p>
+    <p class="intro">Un profil full stack, avec une spécialité&nbsp;: les plateformes cloud serverless, de l'infrastructure jusqu'à l'écran.</p>
     <div class="grid" id="skills"></div>
   </div>
 </section>
 
 <style>
 .parcours h2{margin-bottom:44px}
-.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:6px}
-.tl li{position:relative;padding:0 0 34px 34px}
-.tl li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--night);border:3px solid var(--peri)}
-.tl li:first-child::before{background:var(--peri)}
-.when{font-size:14px;color:var(--peri)}
+.tl{list-style:none;margin:0 0 0 6px;padding:0;border-left:2px solid var(--line)}
+.tl>li{position:relative;padding:0 0 34px 34px}
+.tl>li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl>li:first-child::before{background:var(--accent)}
+.when{font-size:14px;color:var(--accent)}
 .tl h3{font-size:22px;margin:4px 0 2px}
 .role{color:var(--mute);font-size:15px;margin-bottom:10px}
-.tl p{margin:0 0 10px;max-width:760px;color:#dcdaf7}
+.tl p{margin:0 0 10px;max-width:760px;color:var(--text)}
 .tl details{max-width:760px}
-.tl summary{cursor:pointer;color:var(--peri);font-weight:600;font-size:15px;padding:6px 0;list-style:none}
+.tl summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;padding:6px 0;list-style:none}
 .tl summary::-webkit-details-marker{display:none}
 .tl summary::after{content:" +"}.tl details[open] summary::after{content:" –"}
-.tl ul{margin:8px 0 12px;padding-left:20px;color:#cfccf2}
-.tl ul li{padding:0 0 6px;border:0}.tl ul li::before{display:none}
+.tl ul{margin:8px 0 12px;padding-left:20px;color:var(--text)}
+.tl ul li{padding:0 0 6px}
 </style>
 <section class="parcours" id="parcours">
   <div class="wrap">
@@ -163,11 +165,13 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 </section>
 
 <style>
-.certs{background:var(--deep)}
+.certs{background:var(--alt)}
 .certs .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
 .certs h2{margin-bottom:30px}
-.row{display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-top:1px solid var(--line)}
-.badge{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font:700 15px Poppins,sans-serif}
+.row{display:flex;gap:18px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.row img{flex:none;width:72px;height:72px;object-fit:contain}
+.badge{flex:none;width:72px;height:72px;border-radius:18px;display:grid;place-items:center;font:700 18px Poppins,sans-serif;background:var(--chip);color:var(--accent)}
+.badge.dash{background:none;border:2px dashed var(--line);font-size:26px}
 .row h3{font-size:19px;margin-bottom:4px}
 .row p{margin:0;color:var(--mute);font-size:15px}
 @media(max-width:820px){.certs .wrap{grid-template-columns:1fr;gap:40px}}
@@ -176,14 +180,15 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
   <div class="wrap">
     <div>
       <h2>Certifications</h2>
-      <div class="row"><div class="badge" style="background:#fff;color:#1a73e8">GCP</div><div><h3>Associate Cloud Engineer</h3><p>Google Cloud · obtenue en août 2024, valide jusqu'en 2027</p></div></div>
-      <div class="row"><div class="badge" style="background:#232f3e;color:#ff9900">AWS</div><div><h3>Solutions Architect – Associate</h3><p>Amazon Web Services · obtenue en août 2022</p></div></div>
+      <div class="row"><img src="badge-gcp.png" alt="Badge Google Cloud Certified Associate Cloud Engineer" width="160" height="160"><div><h3>Associate Cloud Engineer</h3><p>Google Cloud · obtenue en août 2024</p></div></div>
+      <div class="row"><img src="badge-aws.png" alt="Badge AWS Certified Solutions Architect Associate" width="139" height="160"><div><h3>Solutions Architect – Associate</h3><p>Amazon Web Services · obtenue en août 2022</p></div></div>
+      <div class="row"><div class="badge dash">+</div><div><h3>D'autres certifications en préparation</h3><p>Pour continuer à progresser sur le cloud et l'IA</p></div></div>
     </div>
     <div>
       <h2>Formation</h2>
-      <div class="row"><div class="badge" style="background:var(--indigo)">M2</div><div><h3>Master informatique, architecture et ingénierie du logiciel et du web</h3><p>Université de Montpellier · 2018 – 2020</p></div></div>
-      <div class="row"><div class="badge" style="background:rgba(255,255,255,.08)">L3</div><div><h3>Licence informatique</h3><p>Université de Bordeaux · 2016 – 2018</p></div></div>
-      <div class="row"><div class="badge" style="background:rgba(255,255,255,.08)">L2</div><div><h3>Licence informatique</h3><p>Université des Antilles · 2014 – 2016</p></div></div>
+      <div class="row"><div class="badge">M2</div><div><h3>Master informatique, architecture et ingénierie du logiciel et du web</h3><p>Université de Montpellier · 2018 – 2020</p></div></div>
+      <div class="row"><div class="badge">L3</div><div><h3>Licence informatique</h3><p>Université de Bordeaux · 2016 – 2018</p></div></div>
+      <div class="row"><div class="badge">L2</div><div><h3>Licence informatique</h3><p>Université des Antilles · 2014 – 2016</p></div></div>
     </div>
   </div>
 </section>
@@ -194,56 +199,91 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font:600 19px Poppins,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--peri)}.faq details[open] summary::after{content:"–"}
-.faq details p{margin:12px 0 0;color:#d4d2f5;max-width:640px}
+.faq summary::after{content:"+";color:var(--accent)}.faq details[open] summary::after{content:"–"}
+.faq details p{margin:12px 0 0;color:var(--text);max-width:640px}
+.faq details a{color:var(--accent);font-weight:600}
 @media(max-width:820px){.faq .wrap{grid-template-columns:1fr;gap:24px}}
 </style>
 <section class="faq">
   <div class="wrap">
     <h2>Questions fréquentes</h2>
     <div>
-      <details><summary>Sur quel type de mission puis-je vous solliciter&nbsp;?</summary><p>Développement fullstack sur une plateforme existante, conception d'une architecture cloud, POC pour valider une idée, ou rôle de référent technique sur l'infrastructure et les tests. J'ai aussi l'habitude de mener un produit de l'idée au MVP en production.</p></details>
-      <details><summary>Travaillez-vous à distance&nbsp;?</summary><p>Oui. Je suis basé à Toulouse et j'interviens sur site, en hybride ou entièrement à distance. J'ai passé plus de quatre ans en remote sur la plateforme d'Alterna énergie, et j'ai travaillé chaque jour en anglais avec des équipes au Portugal.</p></details>
-      <details><summary>Quelle est votre stack de prédilection&nbsp;?</summary><p>TypeScript de bout en bout&nbsp;: Angular côté front, Node et NestJS ou du serverless AWS côté back, Terraform pour l'infrastructure et Playwright pour les tests. Je travaille aussi en Java et Spring Boot.</p></details>
-      <details><summary>Comment démarrer&nbsp;?</summary><p>Le plus simple est de réserver un créneauréserver un créneau de 15&nbsp;minutes&nbsp;:nbsp;: vous me présentez votre besoin, et je vous dis franchement si je suis la bonne personne pour y répondre.</p></details>
+      <details><summary>Sur quel type de mission puis-je vous solliciter ?</summary><p>Développement full stack sur une application existante, conception d'une architecture cloud, POC pour valider une idée, ou rôle de référent technique sur l'infrastructure et les tests. J'ai aussi l'habitude de mener un produit de l'idée au MVP en production.</p></details>
+      <details><summary>Travaillez-vous à distance ?</summary><p>Oui. Je suis basé à Toulouse et je m'adapte à votre organisation. J'ai travaillé quatre ans en format hybride, et en full remote avec des équipes basées au Portugal, en anglais au quotidien.</p></details>
+      <details><summary>Quelle est votre stack de prédilection ?</summary><p>TypeScript de bout en bout&nbsp;: Angular côté front, Node et NestJS ou du serverless AWS côté back, Terraform pour l'infrastructure et Playwright pour les tests. Je travaille aussi en Java et Spring Boot.</p></details>
+      <details><summary>Comment démarrer ?</summary><p>Le plus simple est de réserver <a href="https://calendly.com/tremor-sullyvan-pro">un créneau de 15 minutes</a>. Vous me présentez votre besoin, et je vous dis franchement si je suis la bonne personne pour y répondre.</p></details>
     </div>
   </div>
 </section>
 
 <style>
-.contact{background:var(--indigo);text-align:center;padding:110px 0}
+.contact{background:var(--indigo);color:#fff;text-align:center;padding:110px 0}
 .contact h2{font-size:clamp(34px,5.6vw,64px);max-width:820px;margin:0 auto}
 .contact p{color:#e8e6ff;font-size:18px;margin:20px auto 34px;max-width:560px}
 .contact .cta{justify-content:center}
-.contact .btn.ghost{border-color:rgba(255,255,255,.45)}
-.contact .mail{display:block;margin-top:26px;color:#e8e6ff}
-footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-footer nav{all:unset;display:flex;gap:22px}
+.contact .btn.main{background:#fff;color:#14113f}.contact .btn.main:hover{background:#d9d7ff}
+.contact .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.contact .mail{display:inline-block;margin-top:26px;color:#e8e6ff}
+.save{max-width:520px;margin:46px auto 0;padding-top:34px;border-top:1px solid rgba(255,255,255,.25)}
+.save label{display:block;font:600 17px Poppins,sans-serif;margin-bottom:14px}
+.save form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.save input{flex:1 1 240px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;font:16px Inter,sans-serif}
+.save input::placeholder{color:#c9c6f5}
+.save small{display:block;margin-top:12px;color:#d4d2f5;font-size:14px;min-height:1.2em}
 </style>
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Un projet en tête&nbsp;? Parlons-en.</h2>
+    <h2>Un projet en tête ? Parlons-en.</h2>
     <p>Réservez un créneau, ou écrivez-moi directement.</p>
     <div class="cta">
       <a class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
+      <a class="btn ghost" href="cv.pdf" download="CV-Sullyvan-Tremor.pdf">Télécharger mon CV</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/sully-tremor">GitHub</a>
     </div>
     <a class="mail" href="mailto:tremor.sullyvan.pro@gmail.com">tremor.sullyvan.pro@gmail.com</a>
+    <div class="save">
+      <label for="email">Laissez votre e-mail, je vous recontacte</label>
+      <form id="saveform">
+        <input id="email" name="email" type="email" required autocomplete="email" placeholder="vous@entreprise.fr">
+        <button class="btn main" type="submit">Enregistrer mon mail</button>
+      </form>
+      <small id="savemsg" role="status"></small>
+    </div>
   </div>
 </section>
+
+<style>
+footer{background:var(--night);color:#a9a6d6;padding:44px 0 30px}
+footer .trust{display:flex;flex-wrap:wrap;align-items:center;gap:22px 40px;padding-bottom:30px;border-bottom:1px solid rgba(183,179,255,.18)}
+footer .trust small{font-size:14px;width:100%}
+footer .trust img{height:34px;width:auto;opacity:.8}
+footer .trust b{font:600 16px Poppins,sans-serif;color:#d9d7ff;opacity:.8}
+footer .base{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-top:24px;font-size:14px}
+footer .base div{display:flex;gap:22px}
+footer a{color:#d9d7ff}
+</style>
 <footer>
   <div class="wrap">
-    <span>© 2026 Sullyvan Tremor · Senior Software Engineer freelance, Toulouse</span>
-    <nav><a href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a><a href="https://github.com/sully-tremor">GitHub</a><a href="#top">Haut de page</a></nav>
+    <div class="trust">
+      <small>Ils m'ont fait confiance</small>
+      <img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72">
+      <img src="logo-orpea.png" alt="ORPEA" width="150" height="72">
+      <img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72">
+      <img src="logo-ga.png" alt="GA Smart Building" width="175" height="72">
+      <b>Berger-Levrault</b><b>Twelv</b><b>Finvens</b>
+    </div>
+    <div class="base">
+      <span>© 2027 Sullyvan Tremor</span>
+      <div><a href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a><a href="https://github.com/sully-tremor">GitHub</a><a href="#top">Haut de page</a></div>
+    </div>
   </div>
 </footer>
 
 <script>
 {
 const skills=[
-  {big:1,t:"Plateformes cloud serverless",d:"Conception et développement de plateformes complètes sur AWS, découpées en modules métier, décrites en Terraform et intégrées au SI existant (CRM, facturation, partenaires). C'est ce que je fais depuis plus de quatre ans sur Usy, la plateforme B2B d'Alterna énergie.",k:["AWS Lambda & serverless","Terraform","Monorepo Nx","TypeScript","CI/CD GitHub"]},
+  {big:1,t:"Plateformes cloud serverless",d:"Conception et développement de plateformes complètes sur AWS, découpées en modules métier, décrites en Terraform et intégrées au SI existant (CRM, facturation, partenaires).",k:["AWS Lambda & serverless","Terraform","Monorepo Nx","TypeScript","CI/CD GitHub"]},
   {t:"Front-end",d:"Des écrans clairs et maintenables, construits en composants réutilisables, avec design system et marque blanche quand le produit l'exige.",k:["Angular","React","TypeScript","Design system"]},
   {t:"Back-end & API",d:"API REST et logique métier isolée de l'infrastructure grâce à l'architecture hexagonale, y compris des moteurs de règles métier complexes.",k:["NestJS","Node.js","Java","Spring Boot","PostgreSQL"]},
   {t:"Qualité & tests",d:"Des tests automatisés intégrés à la CI, du TDD sur les règles sensibles, des revues de code et une dette technique tenue sous contrôle.",k:["Playwright","Cypress","TDD","Clean code"]},
@@ -252,28 +292,46 @@ const skills=[
 document.getElementById('skills').innerHTML=skills.map(s=>`<div class="skill${s.big?' big':''}"><h3>${s.t}</h3><p>${s.d}</p><div class="tags">${s.k.map(k=>`<span>${k}</span>`).join('')}</div></div>`).join('');
 
 const xp=[
-  {w:"Oct. 2022 – déc. 2026 · 4 ans",c:"Alterna énergie",r:"Consultant fullstack · à distance",d:"Plateforme B2B Usy : suivi des consommations, contrats, factures et performance énergétique pour les entreprises et collectivités, et accès au marché pour les producteurs. Équipe agile de 9 personnes.",l:["Monorepo Nx 100 % TypeScript, front Angular, back serverless AWS en modules métier","Intégration au SI de l'énergéticien : CRM, facturation, gestionnaire de réseau","Infrastructure en Terraform et tests automatisés jusqu'au bout de la CI/CD","Claude Code au quotidien pour la documentation, la maintenance, les études et les revues"]},
+  {w:"Oct. 2022 – déc. 2026 · 4 ans",c:"Alterna énergie",r:"Consultant full stack",d:"Plateforme B2B Usy : suivi des consommations, contrats, factures et performance énergétique pour les entreprises et collectivités, et accès au marché pour les producteurs. Équipe agile de 9 personnes.",l:["Monorepo Nx 100 % TypeScript, front Angular, back serverless AWS en modules métier","Intégration au SI de l'énergéticien : CRM, facturation, gestionnaire de réseau","Infrastructure en Terraform et tests automatisés jusqu'au bout de la CI/CD","Claude Code au quotidien pour la documentation, la maintenance, les études et les revues"]},
   {w:"Juil. – sept. 2022",c:"GA Smart Building",r:"Consultant software engineer",d:"POC de plateforme IoT pour bâtiments intelligents : collecter et exploiter les données des équipements, interagir à distance avec eux, et déployer vite sur chaque nouveau bâtiment.",l:["AWS IoT, MQTT et Python","Infrastructure Terraform pour un déploiement reproductible"]},
   {w:"Mai – juin 2022",c:"Finvens",r:"Consultant cloud builder",d:"POC d'analyse documentaire par OCR pour extraire automatiquement les informations des justificatifs (relevés bancaires aux formats variés) et accélérer le montage des dossiers.",l:["Conception d'une architecture serverless sur AWS","Intégration d'Amazon Textract","Présentation des résultats et des pistes d'industrialisation"]},
-  {w:"Janv. – avr. 2022",c:"Innov'ATM",r:"Consultant fullstack",d:"DroneKeeper : la plateforme où les télépilotes préparent leurs missions et suivent leurs demandes d'autorisation de vol, pour intégrer les drones dans l'espace aérien en sécurité.",l:["Écrans React en composants réutilisables, gestion d'état et intégration des API","Conception et développement d'API REST","Sensibilisation au clean code et à l'architecture hexagonale","Tests automatisés intégrés à la CI, revues de code, réduction de la dette technique"]},
+  {w:"Janv. – avr. 2022",c:"Innov'ATM",r:"Consultant full stack",d:"DroneKeeper : la plateforme où les télépilotes préparent leurs missions et suivent leurs demandes d'autorisation de vol, pour intégrer les drones dans l'espace aérien en sécurité.",l:["Écrans React en composants réutilisables, gestion d'état et intégration des API","Conception et développement d'API REST","Sensibilisation au clean code et à l'architecture hexagonale","Tests automatisés intégrés à la CI, revues de code, réduction de la dette technique"]},
   {w:"Mai – déc. 2021",c:"ORPEA",r:"Lead developer",d:"Moteur de règles (EDI) au cœur du CRM qui traite les demandes d'entrée en maison de retraite et désigne l'apporteur d'affaires à rémunérer pour chaque prospect.",l:["Encadrement technique d'une équipe de 2 développeurs","Moteur de règles en architecture hexagonale, développé en TDD (Java, Spring Boot)","Intégration automatisée des leads quel que soit leur canal d'entrée","Travail quotidien en anglais avec des équipes au Portugal et à Paris"]},
-  {w:"Janv. – mars 2021",c:"Twelv",r:"Consultant fullstack · V1",d:"Après le MVP, réalisation de la V1 : nouvelles fonctionnalités, refonte complète des écrans et modèle de données repensé.",l:["Refonte des écrans Angular avec le designer et mise en place d'un design system","Application en marque blanche, personnalisée par client","Gestion fine des rôles et permissions","Migrations Liquibase sans perte de données"]},
-  {w:"Oct. – déc. 2020",c:"Berger-Levrault",r:"Consultant fullstack",d:"Application de dashboards personnalisés qui interroge l'API Jira pour présenter et modifier ses données.",l:["Back-end NestJS et écrans Angular","Démos aux utilisateurs et parties prenantes","Documentation technique"]},
-  {w:"Févr. – avr. 2020",c:"Twelv",r:"Consultant fullstack · MVP",d:"Plateforme de partage des connaissances en entreprise, menée de l'idée à la production en binôme avec un développeur senior : un MVP livré en 3 mois.",l:["Socle JHipster : Spring Boot, Spring Security, JPA, Liquibase, Angular","Itérations courtes et échanges réguliers avec le client","PostgreSQL"]}
+  {w:"Janv. – mars 2021",c:"Twelv",r:"Consultant full stack · V1",d:"Après le MVP, réalisation de la V1 : nouvelles fonctionnalités, refonte complète des écrans et modèle de données repensé.",l:["Refonte des écrans Angular avec le designer et mise en place d'un design system","Application en marque blanche, personnalisée par client","Gestion fine des rôles et permissions","Migrations Liquibase sans perte de données"]},
+  {w:"Oct. – déc. 2020",c:"Berger-Levrault",r:"Consultant full stack",d:"Application de dashboards personnalisés qui interroge l'API Jira pour présenter et modifier ses données.",l:["Back-end NestJS et écrans Angular","Démos aux utilisateurs et parties prenantes","Documentation technique"]},
+  {w:"Févr. – avr. 2020",c:"Twelv",r:"Consultant full stack · MVP",d:"Plateforme de partage des connaissances en entreprise, menée de l'idée à la production en binôme avec un développeur senior : un MVP livré en 3 mois.",l:["Socle JHipster : Spring Boot, Spring Security, JPA, Liquibase, Angular","Itérations courtes et échanges réguliers avec le client","PostgreSQL"]}
 ];
 document.getElementById('tl').innerHTML=xp.map(x=>`<li><div class="when">${x.w}</div><h3>${x.c}</h3><div class="role">${x.r}</div><p>${x.d}</p><details><summary>Ma contribution</summary><ul>${x.l.map(i=>`<li>${i}</li>`).join('')}</ul></details></li>`).join('');
 
+const root=document.documentElement,tb=document.getElementById('theme');
+const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+function paint(){const d=isDark();tb.innerHTML=d?sun:moon;tb.setAttribute('aria-label',d?'Activer le mode jour':'Activer le mode nuit')}
+tb.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}paint()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
+new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:['data-theme']});
+paint();
+
+document.getElementById('saveform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=document.getElementById('email').value.trim();
+  const body=encodeURIComponent(`Bonjour Sullyvan,\n\nJe souhaite être recontacté à cette adresse : ${v}\n`);
+  location.href=`mailto:tremor.sullyvan.pro@gmail.com?subject=${encodeURIComponent('Prise de contact depuis votre portfolio')}&body=${body}`;
+  document.getElementById('savemsg').textContent='Votre messagerie s\'ouvre avec un message prêt à envoyer. Il ne reste qu\'à cliquer sur Envoyer.';
+});
+
 const cv=document.getElementById('net'),ctx=cv.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let pts=[],W=0,H=0;
+let pts=[],W=0,H=0,rgb='183,179,255';
 function size(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0);
   const n=Math.min(90,Math.round(W*H/16000));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))}
-function draw(){ctx.clearRect(0,0,W,H);
+function draw(){rgb=isDark()?'183,179,255':'59,50,217';ctx.clearRect(0,0,W,H);
   for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
   for(let i=0;i<pts.length;i++){const a=pts[i];
     for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
-      if(d<130){ctx.strokeStyle=`rgba(183,179,255,${(1-d/130)*.45})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
-    ctx.fillStyle='rgba(220,218,255,.8)';ctx.beginPath();ctx.arc(a.x,a.y,1.6,0,7);ctx.fill()}
+      if(d<130){ctx.strokeStyle=`rgba(${rgb},${(1-d/130)*.4})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
+    ctx.fillStyle=`rgba(${rgb},.75)`;ctx.beginPath();ctx.arc(a.x,a.y,1.6,0,7);ctx.fill()}
   if(!still)requestAnimationFrame(draw)}
 const ro=new ResizeObserver(()=>{size();if(still)draw()});ro.observe(cv);
 size();draw();
