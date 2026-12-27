@@ -1,4 +1,4 @@
-<h1 align="center">Sullyvan Tremor — Portfolio</h1>
+<h1 align="center">Sullyvan TREMOR — Portfolio</h1>
 
 <p align="center">
   Freelance Senior Software Engineer based in Toulouse, France.<br>
@@ -19,7 +19,7 @@ This repository holds the source of my portfolio: who I am, what I can do for a 
 
 ## Highlights
 
-- 🌍 **French and English**: follows the browser language, with an FR/EN button. `?lang=en` or `?lang=fr` forces it.
+- 🌍 **French and English**: follows the browser language, with a flag button. `?lang=en` or `?lang=fr` forces it.
 - 🌗 **Light and dark mode**: follows the device setting, with a toggle.
 - 📱 **Responsive**: desktop, tablet and mobile.
 - ♿ **Reduced motion**: the animated background and the logo carousel stop for visitors who ask for less motion.
@@ -61,16 +61,19 @@ Opening `index.html` directly in the browser works too.
 ```
 .
 ├── index.html            # The site (HTML, CSS and JS in a single file)
-├── portrait.jpg          # Hero photo
 ├── cv.pdf                # Downloadable CV (French)
 ├── cv-en.pdf             # Downloadable CV (English)
-├── badge-*.png           # Certification badges
-├── logo-*.png            # Client logos for the carousel
+├── assets/               # Images used by the site
+│   ├── portrait.jpg
+│   ├── badges/           # Certification badges
+│   └── logos/            # Client logos for the carousel
 ├── docs/                 # Images used by this README
-├── signature/            # Email signature images
+├── signature/            # Email signature images (do not move)
 ├── CNAME                 # Custom domain
 └── .nojekyll             # Serves the files as they are on GitHub Pages
 ```
+
+`index.html`, the two CVs, `signature/`, `CNAME` and `.nojekyll` stay at the root: their addresses are public or required by GitHub Pages.
 
 ### Updating the content
 
@@ -84,4 +87,4 @@ The images in `signature/` are loaded by emails already sent, from `https://raw.
 
 ---
 
-© 2027 Sullyvan Tremor
+© 2027 Sullyvan TREMOR

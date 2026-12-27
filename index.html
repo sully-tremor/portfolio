@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sullyvan Tremor — Senior Software Engineer freelance</title>
+<title>Sullyvan TREMOR — Senior Software Engineer freelance</title>
 <meta name="claude:search" content="Portfolio personnel d'un Senior Software Engineer freelance basé à Toulouse. La page présente son accompagnement, son expertise, son parcours de missions, ses certifications, sa formation, une FAQ, un lien pour réserver un créneau et télécharger son CV. Mode jour et mode nuit, réseau de points animé, typographie Poppins. Site vitrine de développeur, CV en ligne.">
-<meta name="description" content="Sullyvan Tremor, Senior Software Engineer freelance à Toulouse : applications web sur mesure, de l'idée à la production.">
+<meta name="description" content="Sullyvan TREMOR, Senior Software Engineer freelance à Toulouse : applications web sur mesure, de l'idée à la production.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -37,29 +37,35 @@ section{padding:96px 0}
 
 <style>
 nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
-.logo{font:700 18px Poppins,sans-serif;text-decoration:none;margin-right:auto}
+nav.top .wrap{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr);align-items:center;gap:24px;height:68px}
+nav.top .actions{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+nav.top [data-w]{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:0;white-space:nowrap}
+nav.top [data-w]::after{content:attr(data-w);height:0;visibility:hidden;overflow:hidden}
+.logo{font:700 18px Poppins,sans-serif;text-decoration:none;justify-self:start;white-space:nowrap}
 .logo span{color:var(--accent)}
 nav.top .links{display:flex;gap:24px;font-size:15px}
 nav.top .links a{text-decoration:none;color:var(--mute)}nav.top .links a:hover{color:var(--ink)}
 nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 #theme{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
 #theme svg{width:20px;height:20px}
-#lang{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer;flex:none;margin-right:-14px}
-@media(max-width:860px){nav.top .links{display:none}}@media(max-width:520px){nav.top .btn.main{display:none}}
+#lang{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;display:grid;place-items:center;cursor:pointer;flex:none;padding:0}
+#lang svg{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px var(--line)}
+@media(max-width:980px){nav.top .links{display:none}nav.top .wrap{grid-template-columns:1fr auto}}@media(max-width:520px){nav.top .btn.main{display:none}}
 </style>
 <nav class="top">
   <div class="wrap">
-    <a class="logo" href="#top">Sullyvan <span>Tremor</span></a>
+    <a class="logo" href="#top">Sullyvan <span>TREMOR</span></a>
     <div class="links">
-      <a data-i="nav.exp" href="#expertise">Expertise</a>
-      <a data-i="nav.xp" href="#parcours">Parcours</a>
-      <a data-i="nav.cert" href="#certifications">Certifs</a>
-      <a data-i="nav.contact" href="#contact">Contact</a>
+      <a data-i="nav.exp" data-w="Expertise" href="#expertise">Expertise</a>
+      <a data-i="nav.xp" data-w="Experience" href="#parcours">Parcours</a>
+      <a data-i="nav.cert" data-w="Certifications" href="#certifications">Certifications</a>
+      <a data-i="nav.contact" data-w="Contact" href="#contact">Contact</a>
     </div>
-    <button id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+    <div class="actions">
+    <button id="lang" type="button" lang="en" aria-label="Switch to English"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="m0 0 60 30m0-30L0 30"/><path stroke="#C8102E" stroke-width="2.5" d="m0 0 60 30m0-30L0 30"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#C8102E" stroke-width="6" d="M30 0v30M0 15h60"/></svg></button>
     <button id="theme" type="button" aria-label="Activer le mode nuit"></button>
-    <a data-i="book" class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
+    <a data-i="book" data-w="Un créneau pour échanger" class="btn main" href="https://calendly.com/tremor-sullyvan-pro">Un créneau pour échanger</a>
+    </div>
   </div>
 </nav>
 
@@ -86,7 +92,7 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
         <a class="btn ghost" href="cv.pdf" download="CV-Sullyvan-Tremor.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg><span data-i="cv">Télécharger mon CV</span></a>
       </div>
     </div>
-    <div class="portrait"><img src="portrait.jpg" alt="Portrait de Sullyvan Tremor" data-alt="Portrait of Sullyvan Tremor" width="440" height="509"></div>
+    <div class="portrait"><img src="assets/portrait.jpg" alt="Portrait de Sullyvan Tremor" data-alt="Portrait of Sullyvan Tremor" width="440" height="509"></div>
   </div>
 </header>
 
@@ -184,8 +190,8 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
   <div class="wrap">
     <div>
       <h2 data-i="cert.h2">Certifications</h2>
-      <div class="row"><img src="badge-gcp.png" alt="Badge Google Cloud Certified Associate Cloud Engineer" data-alt="Google Cloud Certified Associate Cloud Engineer badge" width="160" height="160"><div><h3>Associate Cloud Engineer</h3><p data-i="c1">Google Cloud · obtenue en août 2024</p></div></div>
-      <div class="row"><img src="badge-aws.png" alt="Badge AWS Certified Solutions Architect Associate" data-alt="AWS Certified Solutions Architect Associate badge" width="139" height="160"><div><h3>Solutions Architect – Associate</h3><p data-i="c2">Amazon Web Services · obtenue en août 2022</p></div></div>
+      <div class="row"><img src="assets/badges/gcp.png" alt="Badge Google Cloud Certified Associate Cloud Engineer" data-alt="Google Cloud Certified Associate Cloud Engineer badge" width="160" height="160"><div><h3>Associate Cloud Engineer</h3><p data-i="c1">Google Cloud · obtenue en août 2024</p></div></div>
+      <div class="row"><img src="assets/badges/aws.png" alt="Badge AWS Certified Solutions Architect Associate" data-alt="AWS Certified Solutions Architect Associate badge" width="139" height="160"><div><h3>Solutions Architect – Associate</h3><p data-i="c2">Amazon Web Services · obtenue en août 2022</p></div></div>
       <div class="row"><div class="badge dash">+</div><div><h3 data-i="c3">D'autres certifications en préparation</h3><p data-i="c3t">Pour continuer à progresser sur le cloud et l'IA</p></div></div>
     </div>
     <div>
@@ -286,24 +292,27 @@ footer .social{display:flex;align-items:center;gap:12px}
 footer .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(183,179,255,.25);color:#e8e6ff;text-decoration:none}
 footer .social a:hover{border-color:#b7b3ff}
 footer .social svg{width:20px;height:20px}
-footer .top-link{color:#a9a6d6}
+@media(max-width:1340px){footer{padding-bottom:88px}}
+#totop{position:fixed;right:20px;bottom:20px;z-index:9;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--indigo);color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:0 6px 18px rgba(8,7,42,.3);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+#totop.show{opacity:1;visibility:visible;transform:none}
+#totop svg{width:22px;height:22px}
 </style>
 <footer>
   <div class="wrap">
     <p data-i="ft.label" class="label">Ils m'ont fait confiance</p>
     <div class="marquee" aria-label="Entreprises pour lesquelles j'ai travaillé" data-arialabel="Companies I've worked for">
-      <div class="track"><span><img src="logo-alterna.png" alt="Alterna énergie" width="187" height="72"></span><span><img src="logo-orpea.png" alt="ORPEA" width="150" height="72"></span><span><img src="logo-innovatm.png" alt="Innov'ATM" width="122" height="72"></span><span><img src="logo-ga.png" alt="GA Smart Building" width="175" height="72"></span><span><img src="logo-bergerlevrault.png" alt="Berger-Levrault" width="192" height="64"></span><span><img src="logo-twelv.png" alt="Twelv" width="120" height="41"></span><span><img src="logo-finvens.png" alt="Finvens" width="120" height="30"></span><span aria-hidden="true"><img src="logo-alterna.png" alt="" width="187" height="72"></span><span aria-hidden="true"><img src="logo-orpea.png" alt="" width="150" height="72"></span><span aria-hidden="true"><img src="logo-innovatm.png" alt="" width="122" height="72"></span><span aria-hidden="true"><img src="logo-ga.png" alt="" width="175" height="72"></span><span aria-hidden="true"><img src="logo-bergerlevrault.png" alt="" width="192" height="64"></span><span aria-hidden="true"><img src="logo-twelv.png" alt="" width="120" height="41"></span><span aria-hidden="true"><img src="logo-finvens.png" alt="" width="120" height="30"></span></div>
+      <div class="track"><span><img src="assets/logos/alterna.png" alt="Alterna énergie" width="187" height="72"></span><span><img src="assets/logos/orpea.png" alt="ORPEA" width="150" height="72"></span><span><img src="assets/logos/innovatm.png" alt="Innov'ATM" width="122" height="72"></span><span><img src="assets/logos/ga.png" alt="GA Smart Building" width="175" height="72"></span><span><img src="assets/logos/bergerlevrault.png" alt="Berger-Levrault" width="192" height="64"></span><span><img src="assets/logos/twelv.png" alt="Twelv" width="120" height="41"></span><span><img src="assets/logos/finvens.png" alt="Finvens" width="120" height="30"></span><span aria-hidden="true"><img src="assets/logos/alterna.png" alt="" width="187" height="72"></span><span aria-hidden="true"><img src="assets/logos/orpea.png" alt="" width="150" height="72"></span><span aria-hidden="true"><img src="assets/logos/innovatm.png" alt="" width="122" height="72"></span><span aria-hidden="true"><img src="assets/logos/ga.png" alt="" width="175" height="72"></span><span aria-hidden="true"><img src="assets/logos/bergerlevrault.png" alt="" width="192" height="64"></span><span aria-hidden="true"><img src="assets/logos/twelv.png" alt="" width="120" height="41"></span><span aria-hidden="true"><img src="assets/logos/finvens.png" alt="" width="120" height="30"></span></div>
     </div>
     <div class="base">
-      <span>© 2027 Sullyvan Tremor</span>
+      <span>© 2027 Sullyvan TREMOR</span>
       <div class="social">
         <a href="https://www.linkedin.com/in/sullyvan-tremor"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0A66C2"/><rect x="7" y="12.5" width="4" height="12.5" fill="#fff"/><circle cx="9" cy="8.3" r="2.4" fill="#fff"/><path fill="#fff" d="M14 12.5h3.8v1.8c.6-1.1 2-2.1 4-2.1 3.9 0 4.4 2.6 4.4 5.8V25h-4v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V25H14z"/></svg>LinkedIn</a>
         <a href="https://github.com/sully-tremor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-        <a data-i="ft.top" class="top-link" href="#top">Haut de page</a>
       </div>
     </div>
   </div>
 </footer>
+<a id="totop" href="#top" aria-label="Haut de page" data-arialabel="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></a>
 
 <script>
 {
@@ -322,7 +331,7 @@ const skillsEn=[
 const renderSkills=skills=>document.getElementById('skills').innerHTML=skills.map(s=>`<div class="skill${s.big?' big':''}"><h3>${s.t}</h3><p>${s.d}</p><div class="tags">${s.k.map(k=>`<span>${k}</span>`).join('')}</div></div>`).join('');
 
 const xpFr=[
-  {"w":"Oct. 2022 – déc. 2026 · 4 ans","c":"Alterna énergie (groupe Sorégies)","r":"Senior Software Engineer · Plateforme client B2B grands comptes","d":"Plateforme qui aide les clients B2B d'un fournisseur d'énergie à gérer et optimiser leurs ressources, face à la diversification de l'approvisionnement, à la décarbonisation et à une gestion de l'énergie toujours plus complexe. Environ 10 000 comptes clients.","l":["Équipe pluridisciplinaire : 5 ingénieurs logiciel, 2 Product Owners, 1 Product Designer, 1 QA et 1 Scrum Master.","Mise en place de la stratégie de tests E2E : plus de 350 tests stables, suivis en CI avec des rapports d'exécution.","Usage avancé de l'IA dans le delivery : documentation, études d'architecture et développement de la plateforme. Résultat : vélocité en hausse, revues de code plus courtes et de qualité, documentation plus fournie.","Contribution à plusieurs niveaux de la plateforme : front-end, back-end, cloud et CI/CD."],"k":["AWS","Serverless","Terraform","Node.js","TypeScript","Angular 21","NgRx","Nx","Playwright","Allure","Claude Code"]},
+  {"w":"Oct. 2022 – déc. 2026 · 4 ans","c":"Alterna énergie","r":"Senior Software Engineer · Plateforme client B2B grands comptes","d":"Plateforme qui aide les clients B2B d'un fournisseur d'énergie à gérer et optimiser leurs ressources, face à la diversification de l'approvisionnement, à la décarbonisation et à une gestion de l'énergie toujours plus complexe.","l":["Équipe pluridisciplinaire : 5 ingénieurs logiciel, 2 Product Owners, 1 Product Designer, 1 QA et 1 Scrum Master.","Mise en place de la stratégie de tests E2E : plus de 350 tests stables, suivis en CI avec des rapports d'exécution.","Usage avancé de l'IA dans le delivery : documentation, études d'architecture et développement de la plateforme. Résultat : vélocité en hausse, revues de code plus courtes et de qualité, documentation plus fournie.","Contribution à plusieurs niveaux de la plateforme : front-end, back-end, cloud et CI/CD."],"k":["AWS","Serverless","Terraform","Node.js","TypeScript","Angular 21","NgRx","Nx","Playwright","Allure","Claude Code"]},
   {"w":"Juil. – sept. 2022","c":"GA Smart Building","r":"Cloud builder · POC d'ingestion de données IoT","d":"POC de plateforme IoT pour bâtiments intelligents : collecter et exploiter les données des équipements, interagir à distance avec eux, et déployer vite sur chaque nouveau bâtiment.","l":["Architecture serverless qui ingère, transforme et visualise les données des systèmes embarqués de bâtiments connectés.","Collecte et exploitation des données des équipements, avec interaction à distance.","Infrastructure décrite en code, réutilisable sur chaque nouveau bâtiment."],"k":["AWS","Serverless","IoT","MQTT","Terraform","Python"]},
   {"w":"Mai – juin 2022","c":"Finvens Immo","r":"Cloud builder · Analyseur automatique de relevés bancaires","d":"POC d'analyse documentaire par OCR pour extraire automatiquement les informations des justificatifs (relevés bancaires aux formats variés) et accélérer le montage des dossiers.","l":["Proposition et mise en place d'une architecture serverless qui extrait les informations utiles des relevés de comptes de différentes banques.","Intégration d'un OCR sur des formats de relevés variés, pour accélérer le montage des dossiers.","Présentation des résultats et des pistes d'industrialisation."],"k":["AWS CDK","Serverless","Java 11","Amazon Textract","Machine learning"]},
   {"w":"Janv. – avr. 2022","c":"Innov'ATM","r":"Développeur full stack · Plateforme de préparation de vol","d":"DroneKeeper : la plateforme où les télépilotes préparent leurs missions et suivent leurs demandes d'autorisation de vol, pour intégrer les drones dans l'espace aérien en sécurité.","l":["Développement de nouvelles fonctionnalités sur DroneKeeper, la plateforme où les télépilotes de drones préparent leurs missions et suivent leurs autorisations de vol.","Écrans en composants réutilisables et conception d'API REST.","Tests automatisés intégrés à la CI, revues de code et réduction de la dette technique.","Sensibilisation au clean code et à l'architecture hexagonale."],"k":["Java 11","Spring Boot","React","Cucumber","Cypress","JUnit 5"]},
@@ -331,7 +340,7 @@ const xpFr=[
   {"w":"Oct. 2020 – janv. 2021","c":"Berger-Levrault","r":"Développeur full stack · SaaS de tableaux de bord sur les données Jira","d":"SaaS de dashboards personnalisés qui interroge l'API Jira pour présenter et modifier ses données.","l":["Conception et développement d'un SaaS de dashboards personnalisés, qui récupère, présente et modifie les données Jira via son API.","Développement du back-end et des écrans.","En contexte agile : démos aux utilisateurs et parties prenantes, documentation technique."],"k":["NestJS","Node.js","TypeScript","Angular","PostgreSQL","Docker"]}
 ];
 const xpEn=[
-  {"w":"Oct 2022 – Dec 2026 · 4 years","c":"Alterna énergie (Sorégies group)","r":"Senior Software Engineer · B2B platform for key accounts","d":"Platform helping an energy supplier's B2B customers manage and optimise their resources, as supply diversifies, decarbonisation advances and energy management grows ever more complex. Around 10,000 customer accounts.","l":["Cross-functional team: 5 software engineers, 2 Product Owners, 1 Product Designer, 1 QA engineer and 1 Scrum Master.","Set up the E2E testing strategy: more than 350 stable tests, monitored in CI with execution reports.","Advanced use of AI in delivery: documentation, architecture studies and platform development. Result: higher velocity, shorter and high-quality code reviews, more thorough documentation.","Contributed at several levels of the platform: front end, back end, cloud and CI/CD."],"k":["AWS","Serverless","Terraform","Node.js","TypeScript","Angular 21","NgRx","Nx","Playwright","Allure","Claude Code"]},
+  {"w":"Oct 2022 – Dec 2026 · 4 years","c":"Alterna énergie","r":"Senior Software Engineer · B2B platform for key accounts","d":"Platform helping an energy supplier's B2B customers manage and optimise their resources, as supply diversifies, decarbonisation advances and energy management grows ever more complex.","l":["Cross-functional team: 5 software engineers, 2 Product Owners, 1 Product Designer, 1 QA engineer and 1 Scrum Master.","Set up the E2E testing strategy: more than 350 stable tests, monitored in CI with execution reports.","Advanced use of AI in delivery: documentation, architecture studies and platform development. Result: higher velocity, shorter and high-quality code reviews, more thorough documentation.","Contributed at several levels of the platform: front end, back end, cloud and CI/CD."],"k":["AWS","Serverless","Terraform","Node.js","TypeScript","Angular 21","NgRx","Nx","Playwright","Allure","Claude Code"]},
   {"w":"Jul – Sept 2022","c":"GA Smart Building","r":"Cloud builder · IoT data ingestion proof of concept","d":"Proof of concept for a smart building IoT platform: collect and use equipment data, interact with the equipment remotely, and deploy quickly on each new building.","l":["Serverless architecture that ingests, transforms and visualises data from embedded systems in connected buildings.","Collected and made use of equipment data, with remote interaction.","Infrastructure defined as code, reusable for each new building."],"k":["AWS","Serverless","IoT","MQTT","Terraform","Python"]},
   {"w":"May – Jun 2022","c":"Finvens Immo","r":"Cloud builder · Automated bank statement analyser","d":"Proof of concept for OCR document analysis that automatically extracts information from supporting documents (bank statements in various formats) and speeds up the preparation of client files.","l":["Proposed and set up a serverless architecture that extracts the useful information from account statements issued by different banks.","Integrated OCR across varied statement formats, to speed up the preparation of client files.","Presented the results and options for industrialisation."],"k":["AWS CDK","Serverless","Java 11","Amazon Textract","Machine learning"]},
   {"w":"Jan – Apr 2022","c":"Innov'ATM","r":"Full stack developer · Flight preparation platform","d":"DroneKeeper: the platform where drone pilots prepare their missions and track their flight authorisation requests, so that drones can enter airspace safely.","l":["Built new features for DroneKeeper, the platform where drone pilots prepare their missions and track their flight authorisations.","Screens built from reusable components, and REST API design.","Automated tests integrated into CI, code reviews and technical debt reduction.","Raised awareness of clean code and hexagonal architecture."],"k":["Java 11","Spring Boot","React","Cucumber","Cypress","JUnit 5"]},
@@ -369,7 +378,8 @@ document.getElementById('copymail').addEventListener('click',async()=>{
 });
 
 // Language: ?lang=fr|en, then the visitor's saved choice, then the browser language (French, otherwise English).
-const EN={"nav.exp":"Expertise","nav.xp":"Experience","nav.cert":"Certifications","nav.contact":"Contact","book":"Book a meeting","hero.h1":"Looking for a full stack developer?","hero.lead":"I help you build bespoke applications, from the idea through to production, either reinforcing your product team or working independently. With 6&nbsp;years at an IT consultancy behind me, working alongside technical experts.","cv":"Download my CV","about.h2":"A bit about me","about.p1":"I'm based in Toulouse and work just as well on site as remotely, fully remote or hybrid. I've worked in cross-functional product teams, with software engineers, Product Owners, a Product Designer, a QA engineer and a Scrum Master, as well as fully independently.","about.p2":"6 years designing and delivering cloud applications on AWS, from serverless architecture through to production. My work has spanned energy, aerospace, healthcare and property: I get to grips quickly with a new business domain and understand what really matters. I write code with or without AI: my fundamentals let me understand, review and fix what it produces, and keep moving on my own when it falls short.","about.p3":"<b>What I bring:</b> reliable products that are easy to evolve, and a team that ships with confidence.","about.p4":"<b>What I'm looking for:</b> an engagement with a great working environment, where I can grow while working on innovative topics.","about.p5":"<b>What I give:</b> I become autonomous on a project quickly and genuinely commit to the team. I take ownership of the product goals and actively put ideas forward.","f1":"6 years","f1t":"at an IT consultancy, on client assignments","f2t":"assignments, from proof of concept to production platform","f3t":"cloud certifications, AWS and Google Cloud","exp.h2":"What I can do for you","exp.intro":"A full stack profile with one speciality: serverless cloud platforms, from the infrastructure to the screen.","xp.h2":"My experience","xp.emp":"Full stack & cloud development consultant at Ippon Technologies, Toulouse · Sept 2020 – Nov 2026","cert.h2":"Certifications","c1":"Google Cloud · obtained August 2024","c2":"Amazon Web Services · obtained August 2022","c3":"More certifications on the way","c3t":"To keep progressing in cloud and AI","edu.h2":"Education","e1":"Master's degree in computer science: software and web architecture and engineering","e1t":"University of Montpellier · 2018 – 2020","e2":"Bachelor's degree in computer science","e2t":"University of Bordeaux · 2016 – 2018","e3t":"University of the Antilles · 2014 – 2016","faq.h2":"Frequently asked questions","q0":"What kind of work can I help you with?","a0":"Full stack development on an existing application, designing a cloud architecture, a proof of concept to validate an idea, or a technical lead role on infrastructure and testing. I'm also used to taking a product from idea to MVP in production.","q1":"Do you work remotely?","a1":"Yes. I'm based in Toulouse and adapt to your organisation. I worked in a hybrid setup for four years, and fully remotely with teams based in Portugal, using English every day.","q2":"Why are some assignments short?","a2":"These assignments were planned as short from the outset: they were proofs of concept, delivered on schedule. They let me build in-depth knowledge of cloud topics, which led to my AWS Solutions Architect – Associate certification.","q3":"What is your preferred stack?","a3":"TypeScript end to end: Angular on the front end, Node and NestJS or AWS serverless on the back end, Terraform for infrastructure and Playwright for testing. I also work with Java and Spring Boot.","q4":"How do we get started?","a4":"The easiest way is to book <a href=\"https://calendly.com/tremor-sullyvan-pro\">a 15-minute slot</a>. You tell me what you need, and I'll tell you frankly whether I'm the right person for it.","ct.h2":"Got a project in mind? Let's talk.","ct.p":"Book a slot, or write to me directly.","fm.name":"Name *","fm.mail":"Email *","fm.msg":"Your project","fm.send":"Send message","save.p":"Keep my address handy","save.btn":"Copy my email address","ft.label":"They've trusted me","ft.top":"Back to top"};
+const EN={"nav.exp":"Expertise","nav.xp":"Experience","nav.cert":"Certifications","nav.contact":"Contact","book":"Book a meeting","hero.h1":"Looking for a full stack developer?","hero.lead":"I help you build bespoke applications, from the idea through to production, either reinforcing your product team or working independently. With 6&nbsp;years at an IT consultancy behind me, working alongside technical experts.","cv":"Download my CV","about.h2":"A bit about me","about.p1":"I'm based in Toulouse and work just as well on site as remotely, fully remote or hybrid. I've worked in cross-functional product teams, with software engineers, Product Owners, a Product Designer, a QA engineer and a Scrum Master, as well as fully independently.","about.p2":"6 years designing and delivering cloud applications on AWS, from serverless architecture through to production. My work has spanned energy, aerospace, healthcare and property: I get to grips quickly with a new business domain and understand what really matters. I write code with or without AI: my fundamentals let me understand, review and fix what it produces, and keep moving on my own when it falls short.","about.p3":"<b>What I bring:</b> reliable products that are easy to evolve, and a team that ships with confidence.","about.p4":"<b>What I'm looking for:</b> an engagement with a great working environment, where I can grow while working on innovative topics.","about.p5":"<b>What I give:</b> I become autonomous on a project quickly and genuinely commit to the team. I take ownership of the product goals and actively put ideas forward.","f1":"6 years","f1t":"at an IT consultancy, on client assignments","f2t":"assignments, from proof of concept to production platform","f3t":"cloud certifications, AWS and Google Cloud","exp.h2":"What I can do for you","exp.intro":"A full stack profile with one speciality: serverless cloud platforms, from the infrastructure to the screen.","xp.h2":"My experience","xp.emp":"Full stack & cloud development consultant at Ippon Technologies, Toulouse · Sept 2020 – Nov 2026","cert.h2":"Certifications","c1":"Google Cloud · obtained August 2024","c2":"Amazon Web Services · obtained August 2022","c3":"More certifications on the way","c3t":"To keep progressing in cloud and AI","edu.h2":"Education","e1":"Master's degree in computer science: software and web architecture and engineering","e1t":"University of Montpellier · 2018 – 2020","e2":"Bachelor's degree in computer science","e2t":"University of Bordeaux · 2016 – 2018","e3t":"University of the Antilles · 2014 – 2016","faq.h2":"Frequently asked questions","q0":"What kind of work can I help you with?","a0":"Full stack development on an existing application, designing a cloud architecture, a proof of concept to validate an idea, or a technical lead role on infrastructure and testing. I'm also used to taking a product from idea to MVP in production.","q1":"Do you work remotely?","a1":"Yes. I'm based in Toulouse and adapt to your organisation. I worked in a hybrid setup for four years, and fully remotely with teams based in Portugal, using English every day.","q2":"Why are some assignments short?","a2":"These assignments were planned as short from the outset: they were proofs of concept, delivered on schedule. They let me build in-depth knowledge of cloud topics, which led to my AWS Solutions Architect – Associate certification.","q3":"What is your preferred stack?","a3":"TypeScript end to end: Angular on the front end, Node and NestJS or AWS serverless on the back end, Terraform for infrastructure and Playwright for testing. I also work with Java and Spring Boot.","q4":"How do we get started?","a4":"The easiest way is to book <a href=\"https://calendly.com/tremor-sullyvan-pro\">a 15-minute slot</a>. You tell me what you need, and I'll tell you frankly whether I'm the right person for it.","ct.h2":"Got a project in mind? Let's talk.","ct.p":"Book a slot, or write to me directly.","fm.name":"Name *","fm.mail":"Email *","fm.msg":"Your project","fm.send":"Send message","save.p":"Keep my address handy","save.btn":"Copy my email address","ft.label":"They've trusted me",};
+const FLAG_GB='<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="m0 0 60 30m0-30L0 30"/><path stroke="#C8102E" stroke-width="2.5" d="m0 0 60 30m0-30L0 30"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#C8102E" stroke-width="6" d="M30 0v30M0 15h60"/></svg>',FLAG_FR='<svg viewBox="0 0 3 2" aria-hidden="true"><path fill="#fff" d="M0 0h3v2H0z"/><path fill="#002654" d="M0 0h1v2H0z"/><path fill="#CE1126" d="M2 0h1v2H2z"/></svg>';
 const lb=document.getElementById('lang'),head={title:document.title,desc:document.querySelector('meta[name=description]')};
 const frDesc=head.desc.content,FR=new Map();
 document.querySelectorAll('[data-i]').forEach(e=>FR.set(e,e.innerHTML));
@@ -378,13 +388,13 @@ const frAttrs=attrs.flatMap(([a,d])=>[...document.querySelectorAll(`[${d}]`)].ma
 function setLang(l){
   lang=l;const en=l==='en';
   document.documentElement.lang=en?'en-GB':'fr';
-  document.title=en?'Sullyvan Tremor — Freelance Senior Software Engineer':head.title;
-  head.desc.content=en?'Sullyvan Tremor, freelance Senior Software Engineer in Toulouse: bespoke web applications, from idea to production.':frDesc;
+  document.title=en?'Sullyvan TREMOR — Freelance Senior Software Engineer':head.title;
+  head.desc.content=en?'Sullyvan TREMOR, freelance Senior Software Engineer in Toulouse: bespoke web applications, from idea to production.':frDesc;
   FR.forEach((fr,e)=>e.innerHTML=en?EN[e.dataset.i]:fr);
   frAttrs.forEach(([e,a,fr,tr])=>e.setAttribute(a,en?tr:fr));
   document.querySelectorAll('a[download]').forEach(a=>{a.href=en?'cv-en.pdf':'cv.pdf';a.download=en?'CV-Sullyvan-Tremor-EN.pdf':'CV-Sullyvan-Tremor.pdf'});
   renderSkills(en?skillsEn:skillsFr);renderXp(en?xpEn:xpFr,en?'My contribution':'Ma contribution');
-  lb.textContent=en?'FR':'EN';lb.lang=en?'fr':'en';lb.setAttribute('aria-label',en?'Passer en français':'Switch to English');
+  lb.innerHTML=en?FLAG_FR:FLAG_GB;lb.lang=en?'fr':'en';lb.setAttribute('aria-label',en?'Passer en français':'Switch to English');
   document.getElementById('cmsg').textContent='';document.getElementById('savemsg').textContent='';
   labelForm();paint();
 }
@@ -398,6 +408,9 @@ lb.addEventListener('click',()=>{
   setLang(l);
 });
 setLang(start);
+
+const tt=document.getElementById('totop'),showTop=()=>tt.classList.toggle('show',scrollY>400);
+addEventListener('scroll',showTop,{passive:true});showTop();
 
 const cv=document.getElementById('net'),ctx=cv.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
