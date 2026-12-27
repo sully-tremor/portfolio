@@ -61,16 +61,19 @@ Opening `index.html` directly in the browser works too.
 ```
 .
 ├── index.html            # The site (HTML, CSS and JS in a single file)
-├── portrait.jpg          # Hero photo
 ├── cv.pdf                # Downloadable CV (French)
 ├── cv-en.pdf             # Downloadable CV (English)
-├── badge-*.png           # Certification badges
-├── logo-*.png            # Client logos for the carousel
+├── assets/               # Images used by the site
+│   ├── portrait.jpg
+│   ├── badges/           # Certification badges
+│   └── logos/            # Client logos for the carousel
 ├── docs/                 # Images used by this README
-├── signature/            # Email signature images
+├── signature/            # Email signature images (do not move)
 ├── CNAME                 # Custom domain
 └── .nojekyll             # Serves the files as they are on GitHub Pages
 ```
+
+`index.html`, the two CVs, `signature/`, `CNAME` and `.nojekyll` stay at the root: their addresses are public or required by GitHub Pages.
 
 ### Updating the content
 
