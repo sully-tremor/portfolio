@@ -1,90 +1,93 @@
 # Portfolio — Sullyvan Tremor
 
-Site vitrine de **Sullyvan Tremor**, développeur full stack freelance basé à Toulouse.
+Showcase site of **Sullyvan Tremor**, freelance Senior Software Engineer based in Toulouse, France.
 
-🌐 **En ligne :** https://sully-tremor.github.io/portfolio/
-📅 **Prendre rendez-vous :** https://calendly.com/tremor-sullyvan-pro
-💼 **LinkedIn :** https://www.linkedin.com/in/sullyvan-tremor
+🌐 **Live:** https://sullyvantremor.fr
+📅 **Book a slot:** https://calendly.com/tremor-sullyvan-pro
+💼 **LinkedIn:** https://www.linkedin.com/in/sullyvan-tremor
 
 ---
 
-## Contenu du site
+## Site content
 
-Une seule page, organisée en sections :
+A single page, organised in sections:
 
-| Section | Contenu |
+| Section | Content |
 |---|---|
-| Accroche | Présentation, disponibilité, boutons Calendly et CV |
-| Faisons connaissance | Profil, façon de travailler, chiffres clés |
-| Ce que je fais pour vous | Expertises : cloud serverless, front-end, back-end, qualité, POC / IoT / IA |
-| Mon parcours | Missions de 2020 à 2026, avec le détail de chaque contribution |
-| Certifications & formation | AWS, Google Cloud, Master et licences |
-| Questions fréquentes | Type de missions, travail à distance, stack, missions courtes, prise de contact |
-| Contact | Calendly, CV, formulaire « M'écrire », copie de l'adresse e-mail |
-| Pied de page | Carrousel « Ils m'ont fait confiance », liens LinkedIn et GitHub |
+| Hero | Introduction, Calendly and CV buttons |
+| About | Profile, ways of working, key figures |
+| What I can do for you | Expertise: cloud, development, software quality, AI |
+| Experience | Assignments from 2020 to 2026, with the detail of each contribution |
+| Certifications & education | AWS, Google Cloud, Master's and Bachelor's degrees |
+| FAQ | Kinds of work, remote work, stack, short assignments, getting started |
+| Contact | Calendly, CV, contact form, copy of the email address |
+| Footer | "They've trusted me" logo carousel, LinkedIn and GitHub links |
 
-### Fonctionnalités
+### Features
 
-- **Mode jour / nuit** : suit le réglage de l'appareil, avec un bouton pour basculer (choix mémorisé).
-- **Réseau animé** en fond d'accroche, coupé si le visiteur a activé « réduire les animations ».
-- **Carrousel de logos** clients en défilement continu, en pause au survol.
-- **Formulaire de contact** : ouvre la messagerie du visiteur avec un message prérempli (pas de serveur).
-- **Responsive** : ordinateur, tablette et mobile.
+- **French / English**: follows the browser language (French, otherwise English), with an FR/EN button (the choice is remembered). `?lang=en` or `?lang=fr` forces the language. English strings live in `index.html` (`EN`, `skillsEn`, `xpEn`).
+- **Light / dark mode**: follows the device setting, with a toggle button (the choice is remembered).
+- **Animated network** behind the hero, disabled when the visitor has enabled "reduce motion".
+- **Client logo carousel**, scrolling continuously and pausing on hover.
+- **Contact form**: opens the visitor's mail app with a pre-filled message (no server).
+- **Responsive**: desktop, tablet and mobile.
 
-## Structure du dépôt
+## Repository layout
 
 ```
 .
-├── index.html            # Le site (HTML, CSS et JS dans un seul fichier)
-├── portrait.jpg          # Photo de l'accroche
-├── cv.pdf                # CV téléchargeable
-├── badge-aws.png         # Badges de certification
+├── index.html            # The site (HTML, CSS and JS in a single file)
+├── portrait.jpg          # Hero photo
+├── cv.pdf                # Downloadable CV (French)
+├── cv-en.pdf             # Downloadable CV (English)
+├── badge-aws.png         # Certification badges
 ├── badge-gcp.png
-├── logo-*.png            # Logos clients du carrousel
-├── signature/            # Images de la signature e-mail (voir plus bas)
-└── .nojekyll             # Sert les fichiers tels quels sur GitHub Pages
+├── logo-*.png            # Client logos for the carousel
+├── CNAME                 # Custom domain
+├── signature/            # Email signature images (see below)
+└── .nojekyll             # Serves the files as they are on GitHub Pages
 ```
 
-## Technique
+## Tech
 
-- HTML, CSS et JavaScript **sans framework ni étape de build**.
-- Polices **Poppins** et **Inter** (Google Fonts).
-- Hébergement **GitHub Pages**, depuis la branche `main`, dossier racine.
+- HTML, CSS and JavaScript with **no framework and no build step**.
+- **Poppins** and **Inter** fonts (Google Fonts).
+- Hosted on **GitHub Pages**, from the root of the `main` branch.
 
-## Lancer en local
+## Run locally
 
-Aucune installation n'est nécessaire :
+Nothing to install:
 
 ```bash
 git clone https://github.com/sully-tremor/portfolio.git
 cd portfolio
 python3 -m http.server 8000
-# puis ouvrir http://localhost:8000
+# then open http://localhost:8000
 ```
 
-Ouvrir directement `index.html` dans le navigateur fonctionne aussi.
+Opening `index.html` directly in the browser works too.
 
-## Mettre le site à jour
+## Update the site
 
-1. Modifier `index.html` (ou remplacer une image, le CV…).
-2. Commit et push sur `main`.
-3. GitHub Pages republie automatiquement en une à deux minutes.
+1. Edit `index.html` (or replace an image, the CV…).
+2. Merge into `main`.
+3. GitHub Pages republishes automatically within a minute or two.
 
-Les missions et les expertises sont décrites dans des tableaux JavaScript (`xp` et `skills`) en bas de `index.html` : ajouter une mission revient à ajouter un objet à `xp`.
+Assignments and expertise are described in JavaScript arrays at the bottom of `index.html` (`xpFr` / `xpEn` and `skillsFr` / `skillsEn`): adding an assignment means adding an object to both `xp` arrays. Every change has to be made in both languages.
 
-## Signature e-mail
+## Email signature
 
-Le dossier `signature/` héberge les images utilisées par la signature Gmail. Elles doivent rester accessibles publiquement : **ne pas les renommer ni les supprimer**, sinon les images des e-mails déjà envoyés ne s'afficheront plus.
+The `signature/` folder hosts the images used by the Gmail signature. They must stay publicly accessible: **do not rename or delete them**, otherwise images in emails already sent will stop showing.
 
-| Fichier | Usage |
+| File | Use |
 |---|---|
-| `photo.jpg` | Photo ronde de la signature |
-| `linkedin.png`, `github.png` | Icônes des réseaux |
-| `calendrier.png` | Icône du bouton « Un créneau pour échanger » |
-| `bandeau-anime.gif` | Bandeau animé actuel |
-| `bandeau-v2.jpg`, `bandeau.jpg` | Anciens bandeaux, conservés pour les e-mails déjà envoyés |
+| `photo.jpg` | Round signature photo |
+| `linkedin.png`, `github.png` | Social icons |
+| `calendrier.png` | Icon of the booking button |
+| `bandeau-anime.gif` | Current animated banner |
+| `bandeau-v2.jpg`, `bandeau.jpg` | Old banners, kept for emails already sent |
 
-Les images sont appelées via `https://raw.githubusercontent.com/sully-tremor/portfolio/main/signature/<fichier>`.
+The images are loaded from `https://raw.githubusercontent.com/sully-tremor/portfolio/main/signature/<file>`.
 
 ---
 
