@@ -6,20 +6,20 @@
 </p>
 
 <p align="center">
-  <a href="https://sullyvantremor.fr/?lang=en"><b>Visit the site</b></a> ·
+  <a href="https://sullyvantremor.fr/en/"><b>Visit the site</b></a> ·
   <a href="https://calendly.com/tremor-sullyvan-pro">Book a meeting</a> ·
   <a href="https://www.linkedin.com/in/sullyvan-tremor">LinkedIn</a>
 </p>
 
 <p align="center">
-  <a href="https://sullyvantremor.fr/?lang=en"><img src="docs/preview.jpg" alt="Home page of the portfolio" width="900"></a>
+  <a href="https://sullyvantremor.fr/en/"><img src="docs/preview.jpg" alt="Home page of the portfolio" width="900"></a>
 </p>
 
 This repository holds the source of my portfolio: who I am, what I can do for a client, the assignments I have worked on, and my CV.
 
 ## Highlights
 
-- 🌍 **French and English**: follows the browser language, with a flag button. `?lang=en` or `?lang=fr` forces it.
+- 🌍 **French and English**: one address per language (`/` and `/en/`), declared to search engines with `hreflang`, with a flag link between the two.
 - 🌗 **Light and dark mode**: follows the device setting, with a toggle.
 - 📱 **Responsive**: desktop, tablet and mobile.
 - ♿ **Reduced motion**: the animated background and the logo carousel stop for visitors who ask for less motion.
@@ -27,14 +27,14 @@ This repository holds the source of my portfolio: who I am, what I can do for a 
 
 ## Why a static site rather than a SPA?
 
-The site is a single page, but not a Single-Page Application: it is one hand-written `index.html` with its CSS and a little JavaScript, with no framework and no build step.
+The site is not a Single-Page Application: it is one hand-written page per language, sharing one stylesheet and one script, with no framework and no build step.
 
 - **The need is small.** The content changes a few times a year. There are no routes, no data to fetch from a server and no user accounts, which are the problems a SPA framework is good at solving.
 - **Nothing to maintain around it.** No packages to install, upgrade or patch. The files in this repository are the files that are served.
 - **Light to load.** There is no framework runtime to download before the page works.
 - **Simple hosting.** GitHub Pages serves the files as they are, so merging into `main` publishes the site.
 
-The trade-off: both languages are maintained by hand in one file, and the expertise and experience lists need JavaScript to be displayed. If the site grew (several pages, a blog, a third language), I would move to a static site generator.
+The trade-off: the two pages are maintained by hand in parallel, and the expertise and experience lists need JavaScript to be displayed. If the site grew (several pages, a blog, a third language), I would move to a static site generator.
 
 ## Use of AI
 
@@ -51,7 +51,7 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-Opening `index.html` directly in the browser works too.
+Use the local server rather than opening the files directly, so that the language link works.
 
 <details>
 <summary><b>Maintenance notes</b></summary>
@@ -60,10 +60,13 @@ Opening `index.html` directly in the browser works too.
 
 ```
 .
-├── index.html            # The site (HTML, CSS and JS in a single file)
+├── index.html            # French page
+├── en/index.html         # English page
 ├── cv.pdf                # Downloadable CV (French)
 ├── cv-en.pdf             # Downloadable CV (English)
-├── assets/               # Images used by the site
+├── assets/               # Stylesheet, script and images
+│   ├── site.css
+│   ├── site.js           # Behaviour, assignments and expertise
 │   ├── portrait.jpg
 │   ├── logo.svg          # Logo and favicon
 │   ├── apple-touch-icon.png
@@ -75,11 +78,11 @@ Opening `index.html` directly in the browser works too.
 └── .nojekyll             # Serves the files as they are on GitHub Pages
 ```
 
-`index.html`, the two CVs, `signature/`, `CNAME` and `.nojekyll` stay at the root: their addresses are public or required by GitHub Pages.
+`index.html`, `en/`, the two CVs, `signature/`, `CNAME` and `.nojekyll` stay at the root: their addresses are public or required by GitHub Pages.
 
 ### Updating the content
 
-Assignments and expertise are JavaScript arrays at the bottom of `index.html` (`xpFr` / `xpEn` and `skillsFr` / `skillsEn`). Other English strings are in the `EN` object. Every change has to be made in both languages.
+Page text is in `index.html` and `en/index.html`. Assignments and expertise are JavaScript arrays in `assets/site.js` (`xpFr` / `xpEn` and `skillsFr` / `skillsEn`). Every change has to be made in both languages.
 
 ### Email signature
 
