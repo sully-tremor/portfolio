@@ -75,6 +75,8 @@ Use the local server rather than opening the files directly, so that the languag
 ├── docs/                 # Images used by this README
 ├── signature/            # Email signature images (do not move)
 ├── CNAME                 # Custom domain
+├── sitemap.xml           # Pages listed for search engines
+├── robots.txt
 └── .nojekyll             # Serves the files as they are on GitHub Pages
 ```
 
