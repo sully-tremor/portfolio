@@ -65,6 +65,8 @@ Opening `index.html` directly in the browser works too.
 ├── cv-en.pdf             # Downloadable CV (English)
 ├── assets/               # Images used by the site
 │   ├── portrait.jpg
+│   ├── logo.svg          # Logo and favicon
+│   ├── apple-touch-icon.png
 │   ├── badges/           # Certification badges
 │   └── logos/            # Client logos for the carousel
 ├── docs/                 # Images used by this README
