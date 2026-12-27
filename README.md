@@ -14,7 +14,7 @@ A single page, organised in sections:
 
 | Section | Content |
 |---|---|
-| Hero | Introduction, availability, Calendly and CV buttons |
+| Hero | Introduction, Calendly and CV buttons |
 | About | Profile, ways of working, key figures |
 | What I can do for you | Expertise: cloud, development, software quality, AI |
 | Experience | Assignments from 2020 to 2026, with the detail of each contribution |
