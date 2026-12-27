@@ -62,6 +62,7 @@ Use the local server rather than opening the files directly, so that the languag
 .
 ├── index.html            # French page
 ├── en/index.html         # English page
+├── favicon.ico           # Favicon at the default address
 ├── cv.pdf                # Downloadable CV (French)
 ├── cv-en.pdf             # Downloadable CV (English)
 ├── assets/               # Stylesheet, script and images
@@ -69,6 +70,7 @@ Use the local server rather than opening the files directly, so that the languag
 │   ├── site.js           # Behaviour, assignments and expertise
 │   ├── portrait.jpg
 │   ├── logo.svg          # Logo and favicon
+│   ├── favicon-96.png    # PNG favicon, for search engines
 │   ├── apple-touch-icon.png
 │   ├── badges/           # Certification badges
 │   └── logos/            # Client logos for the carousel
