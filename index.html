@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sullyvan Tremor — Développeur full stack</title>
-<meta name="claude:search" content="Portfolio personnel d'un développeur full stack freelance basé à Toulouse. La page présente son accompagnement, son expertise, son parcours de missions, ses certifications, sa formation, une FAQ, un lien pour réserver un créneau et télécharger son CV. Mode jour et mode nuit, réseau de points animé, typographie Poppins. Site vitrine de développeur, CV en ligne.">
-<meta name="description" content="Sullyvan Tremor, développeur full stack freelance à Toulouse : applications web sur mesure, de l'idée à la production.">
+<title>Sullyvan Tremor — Senior Software Engineer freelance</title>
+<meta name="claude:search" content="Portfolio personnel d'un Senior Software Engineer freelance basé à Toulouse. La page présente son accompagnement, son expertise, son parcours de missions, ses certifications, sa formation, une FAQ, un lien pour réserver un créneau et télécharger son CV. Mode jour et mode nuit, réseau de points animé, typographie Poppins. Site vitrine de développeur, CV en ligne.">
+<meta name="description" content="Sullyvan Tremor, Senior Software Engineer freelance à Toulouse : applications web sur mesure, de l'idée à la production.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -79,7 +79,7 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <div class="dispo"><i></i>Disponible en freelance · Toulouse et à distance</div>
+      <div class="dispo"><i></i>Senior Software Engineer · Disponible en freelance · Toulouse et à distance</div>
       <h1>Vous cherchez un développeur full stack ?</h1>
       <p class="lead">Je vous accompagne dans la création de vos applications sur mesure, de l'idée jusqu'à la mise en production, en renfort de votre équipe produit ou en autonomie. Fort de 6&nbsp;années en ESN, aux côtés d'experts techniques avec qui j'ai collaboré.</p>
       <div class="cta">
@@ -105,12 +105,14 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
   <div class="wrap">
     <h2>Faisons connaissance</h2>
     <div>
-      <p>Je suis basé à Toulouse et je travaille aussi bien sur site qu'à distance, en full remote ou en hybride. J'ai évolué au sein de grandes équipes produit, avec PM, PO, PPO, QA, designer, scrum master et cinq développeurs, comme en totale autonomie.</p>
-      <p><b>Ce qui me plaît&nbsp;:</b> comprendre un métier puis le traduire en une architecture propre et testée, utiliser des technologies modernes, et développer mes connaissances autant que les partager.</p>
-      <p><b>Ce que j'aime&nbsp;:</b> une mission dans laquelle je m'investis pleinement, sans compter mes heures.</p>
+      <p>Je suis basé à Toulouse et je travaille aussi bien sur site qu'à distance, en full remote ou en hybride. J'ai évolué au sein d'équipes produit pluridisciplinaires, avec des ingénieurs logiciel, des Product Owners, un Product Designer, un QA et un Scrum Master, comme en totale autonomie.</p>
+      <p>6 ans à concevoir et livrer des applications cloud sur AWS, de l'architecture serverless jusqu'à la mise en production. Mes missions m'ont fait passer par l'énergie, l'aéronautique, la santé et l'immobilier : je sais entrer vite dans un métier pour en comprendre les vrais enjeux. Je code avec ou sans IA : mes fondamentaux me permettent de comprendre, relire et corriger ce qu'elle produit, et d'avancer en autonomie quand elle ne suffit pas.</p>
+      <p><b>Ce que j'apporte&nbsp;:</b> des produits fiables, faciles à faire évoluer, et une équipe qui livre sereinement.</p>
+      <p><b>Ce que je recherche&nbsp;:</b> une mission où il fait bon vivre et évoluer sur des sujets innovants.</p>
+      <p><b>Ce que je donne&nbsp;:</b> une autonomie rapide sur le projet et une vraie implication dans l'équipe. Je m'approprie les objectifs du produit et je suis force de proposition.</p>
       <div class="facts">
         <div><strong>6 ans</strong><span>en ESN, en mission chez les clients</span></div>
-        <div><strong>8</strong><span>missions, du POC à la plateforme en production</span></div>
+        <div><strong>7</strong><span>missions, du POC à la plateforme en production</span></div>
         <div><strong>2</strong><span>certifications cloud, AWS et Google Cloud</span></div>
       </div>
     </div>
@@ -156,10 +158,13 @@ nav.top .btn.main{min-height:40px;padding:0 16px;font-size:14px}
 .tl summary::after{content:" +"}.tl details[open] summary::after{content:" –"}
 .tl ul{margin:8px 0 12px;padding-left:20px;color:var(--text)}
 .tl ul li{padding:0 0 6px}
+.tl .tags{margin-top:6px;max-width:760px}.tl .tags span{font-size:13px;padding:3px 10px}
+.parcours .employeur{margin:-28px 0 34px;color:var(--mute)}
 </style>
 <section class="parcours" id="parcours">
   <div class="wrap">
     <h2>Mon parcours</h2>
+    <p class="employeur">Consultant développeur full stack & cloud chez Ippon Technologies, Toulouse · sept. 2020 – nov. 2026</p>
     <ol class="tl" id="tl"></ol>
   </div>
 </section>
@@ -304,25 +309,23 @@ footer .top-link{color:#a9a6d6}
 <script>
 {
 const skills=[
-  {big:1,t:"Plateformes cloud serverless",d:"Conception et développement de plateformes complètes sur AWS, découpées en modules métier, décrites en Terraform et intégrées au SI existant (CRM, facturation, partenaires).",k:["AWS Lambda & serverless","Terraform","Monorepo Nx","TypeScript","CI/CD GitHub"]},
-  {t:"Front-end",d:"Des écrans clairs et maintenables, construits en composants réutilisables, avec design system et marque blanche quand le produit l'exige.",k:["Angular","React","TypeScript","Design system"]},
-  {t:"Back-end & API",d:"API REST et logique métier isolée de l'infrastructure grâce à l'architecture hexagonale, y compris des moteurs de règles métier complexes.",k:["NestJS","Node.js","Java","Spring Boot","PostgreSQL"]},
-  {t:"Qualité & tests",d:"Des tests automatisés intégrés à la CI, du TDD sur les règles sensibles, des revues de code et une dette technique tenue sous contrôle.",k:["Playwright","Cypress","TDD","Clean code"]},
-  {t:"POC, IoT & IA",d:"Valider une idée vite : plateforme IoT pour bâtiments connectés, analyse de documents par OCR, et l'IA au quotidien pour documenter, revoir et livrer.",k:["AWS IoT","MQTT","Amazon Textract","Python","Claude Code"]}
+  {"t":"Cloud","d":"Je conçois des architectures serverless sur AWS de bout en bout, du POC jusqu'à la plateforme en production, avec deux certifications cloud (AWS et GCP). Toute l'infrastructure est décrite en code : des environnements identiques et reproductibles, des déploiements sans surprise et une infra que l'équipe peut faire évoluer sans risque.","k":["AWS Lambda & serverless","Terraform","AWS CDK","Google Cloud"]},
+  {"t":"Développement","d":"Je prends un sujet du cadrage à la mise en production. Je conçois des API et des interfaces pensées pour durer, je fais les choix techniques avec l'équipe et je garde le code lisible grâce aux revues. Je traite la dette technique avant qu'elle ne freine les livraisons et j'accompagne les autres développeurs pour que toute l'équipe progresse.","k":["TypeScript","Angular","React","NestJS","Node.js","Spring Boot"]},
+  {"t":"Qualité logicielle","d":"Pour un client, c'est ce qui permet de livrer vite sans casser. Les tests détectent les régressions avant la production et rendent chaque évolution moins chère. Je sais mettre en place une stratégie de test, en faire le suivi et garder les tests stables dans la durée.","k":["Playwright","Cypress","TDD","Clean code"]},
+  {"t":"IA","d":"J'utilise l'IA au quotidien pour gagner en productivité, tout en restant responsable du code produit et de sa qualité.","k":["Claude Code","Revue de code assistée par IA"]}
 ];
 document.getElementById('skills').innerHTML=skills.map(s=>`<div class="skill${s.big?' big':''}"><h3>${s.t}</h3><p>${s.d}</p><div class="tags">${s.k.map(k=>`<span>${k}</span>`).join('')}</div></div>`).join('');
 
 const xp=[
-  {w:"Oct. 2022 – déc. 2026 · 4 ans",c:"Alterna énergie (groupe Sorégies)",r:"Consultant full stack",d:"Plateforme B2B Usy : suivi des consommations, contrats, factures et performance énergétique pour les entreprises et collectivités, et accès au marché pour les producteurs. Équipe agile de 9 personnes.",l:["Monorepo Nx 100 % TypeScript, front Angular, back serverless AWS en modules métier","Intégration au SI de l'énergéticien : CRM, facturation, gestionnaire de réseau","Infrastructure en Terraform et tests automatisés jusqu'au bout de la CI/CD","Claude Code au quotidien pour la documentation, la maintenance, les études et les revues"]},
-  {w:"Juil. – sept. 2022",c:"GA Smart Building",r:"Consultant software engineer",d:"POC de plateforme IoT pour bâtiments intelligents : collecter et exploiter les données des équipements, interagir à distance avec eux, et déployer vite sur chaque nouveau bâtiment.",l:["AWS IoT, MQTT et Python","Infrastructure Terraform réutilisable sur chaque bâtiment"]},
-  {w:"Mai – juin 2022",c:"Finvens",r:"Consultant cloud builder",d:"POC d'analyse documentaire par OCR pour extraire automatiquement les informations des justificatifs (relevés bancaires aux formats variés) et accélérer le montage des dossiers.",l:["Conception d'une architecture serverless sur AWS","Intégration d'Amazon Textract","Présentation des résultats et des pistes d'industrialisation"]},
-  {w:"Janv. – avr. 2022",c:"Innov'ATM",r:"Consultant full stack",d:"DroneKeeper : la plateforme où les télépilotes préparent leurs missions et suivent leurs demandes d'autorisation de vol, pour intégrer les drones dans l'espace aérien en sécurité.",l:["Écrans React en composants réutilisables, gestion d'état et intégration des API","Conception et développement d'API REST","Sensibilisation au clean code et à l'architecture hexagonale","Tests automatisés intégrés à la CI, revues de code, réduction de la dette technique"]},
-  {w:"Mai – déc. 2021",c:"ORPEA",r:"Lead developer",d:"Moteur de règles (EDI) au cœur du CRM qui traite les demandes d'entrée en maison de retraite et désigne l'apporteur d'affaires à rémunérer pour chaque prospect.",l:["Encadrement technique d'une équipe de 2 développeurs","Moteur de règles en architecture hexagonale, développé en TDD (Java, Spring Boot)","Intégration automatisée des leads quel que soit leur canal d'entrée","Travail quotidien en anglais avec des équipes au Portugal et à Paris"]},
-  {w:"Janv. – mars 2021",c:"Twelv",r:"Consultant full stack · V1",d:"Après le MVP, réalisation de la V1 : nouvelles fonctionnalités, refonte complète des écrans et modèle de données repensé.",l:["Refonte des écrans Angular avec le designer et mise en place d'un design system","Application en marque blanche, personnalisée par client","Gestion fine des rôles et permissions","Migrations Liquibase sans perte de données"]},
-  {w:"Oct. 2020 – janv. 2021",c:"Berger-Levrault",r:"Consultant full stack",d:"SaaS de dashboards personnalisés qui interroge l'API Jira pour présenter et modifier ses données.",l:["Back-end NestJS et écrans Angular","Démos aux utilisateurs et parties prenantes","Documentation technique"]},
-  {w:"Févr. – avr. 2020",c:"Twelv",r:"Stage développeur full stack · MVP",d:"Plateforme de partage des connaissances en entreprise, menée de l'idée à la production en binôme avec un développeur senior : un MVP livré en 3 mois.",l:["Socle JHipster : Spring Boot, Spring Security, JPA, Liquibase, Angular","Itérations courtes et échanges réguliers avec le client","PostgreSQL"]}
+  {"w":"Oct. 2022 – déc. 2026 · 4 ans","c":"Alterna énergie (groupe Sorégies)","r":"Senior Software Engineer · Plateforme client B2B grands comptes","d":"Plateforme qui aide les clients B2B d'un fournisseur d'énergie à gérer et optimiser leurs ressources, face à la diversification de l'approvisionnement, à la décarbonisation et à une gestion de l'énergie toujours plus complexe. Environ 10 000 comptes clients.","l":["Équipe pluridisciplinaire : 5 ingénieurs logiciel, 2 Product Owners, 1 Product Designer, 1 QA et 1 Scrum Master.","Mise en place de la stratégie de tests E2E : plus de 350 tests stables, suivis en CI avec des rapports d'exécution.","Usage avancé de l'IA dans le delivery : documentation, études d'architecture et développement de la plateforme. Résultat : vélocité en hausse, revues de code plus courtes et de qualité, documentation plus fournie.","Contribution à plusieurs niveaux de la plateforme : front-end, back-end, cloud et CI/CD."],"k":["AWS","Serverless","Terraform","Node.js","TypeScript","Angular 21","NgRx","Nx","Playwright","Allure","Claude Code"]},
+  {"w":"Juil. – sept. 2022","c":"GA Smart Building","r":"Cloud builder · POC d'ingestion de données IoT","d":"POC de plateforme IoT pour bâtiments intelligents : collecter et exploiter les données des équipements, interagir à distance avec eux, et déployer vite sur chaque nouveau bâtiment.","l":["Architecture serverless qui ingère, transforme et visualise les données des systèmes embarqués de bâtiments connectés.","Collecte et exploitation des données des équipements, avec interaction à distance.","Infrastructure décrite en code, réutilisable sur chaque nouveau bâtiment."],"k":["AWS","Serverless","IoT","MQTT","Terraform","Python"]},
+  {"w":"Mai – juin 2022","c":"Finvens Immo","r":"Cloud builder · Analyseur automatique de relevés bancaires","d":"POC d'analyse documentaire par OCR pour extraire automatiquement les informations des justificatifs (relevés bancaires aux formats variés) et accélérer le montage des dossiers.","l":["Proposition et mise en place d'une architecture serverless qui extrait les informations utiles des relevés de comptes de différentes banques.","Intégration d'un OCR sur des formats de relevés variés, pour accélérer le montage des dossiers.","Présentation des résultats et des pistes d'industrialisation."],"k":["AWS CDK","Serverless","Java 11","Amazon Textract","Machine learning"]},
+  {"w":"Janv. – avr. 2022","c":"Innov'ATM","r":"Développeur full stack · Plateforme de préparation de vol","d":"DroneKeeper : la plateforme où les télépilotes préparent leurs missions et suivent leurs demandes d'autorisation de vol, pour intégrer les drones dans l'espace aérien en sécurité.","l":["Développement de nouvelles fonctionnalités sur DroneKeeper, la plateforme où les télépilotes de drones préparent leurs missions et suivent leurs autorisations de vol.","Écrans en composants réutilisables et conception d'API REST.","Tests automatisés intégrés à la CI, revues de code et réduction de la dette technique.","Sensibilisation au clean code et à l'architecture hexagonale."],"k":["Java 11","Spring Boot","React","Cucumber","Cypress","JUnit 5"]},
+  {"w":"Mai – déc. 2021","c":"Orpea","r":"Lead développeur · Moteur de règles métier","d":"Moteur de règles (EDI) au cœur du CRM qui traite les demandes d'entrée en maison de retraite et désigne l'apporteur d'affaires à rémunérer pour chaque prospect.","l":["Développement de l'EDI du CRM, un moteur de règles qui valide les saisies, traite les demandes d'entrée en maison de retraite et désigne l'apporteur d'affaires à rémunérer pour chaque prospect.","Encadrement technique de 2 développeurs, au sein d'une équipe de 3.","Travail quotidien en anglais avec des équipes au Portugal et à Paris.","Mise en place de la politique qualité et des tests automatisés."],"k":["Java 11","Spring Boot","JHipster","Microservices","Architecture hexagonale"]},
+  {"w":"Janv. – mars 2021","c":"Twelv","r":"Développeur full stack · Plateforme collaborative","d":"Plateforme de partage des connaissances en entreprise.","l":["Réalisation de la V1 de la plateforme de partage des connaissances, à la suite du MVP. J'avais mené ce MVP en stage (févr. – avr. 2020) avec un développeur senior, de l'idée à la production en 3 mois.","Ateliers de cadrage et de conception, développement full stack.","Création d'API permettant les opérations CRUD en base de données.","Refonte des écrans avec le designer et mise en place d'un design system.","Application en marque blanche, avec gestion fine des rôles et permissions."],"k":["JHipster","Spring Boot","Angular","Docker","Kubernetes","Microservices"]},
+  {"w":"Oct. 2020 – janv. 2021","c":"Berger-Levrault","r":"Développeur full stack · SaaS de tableaux de bord sur les données Jira","d":"SaaS de dashboards personnalisés qui interroge l'API Jira pour présenter et modifier ses données.","l":["Conception et développement d'un SaaS de dashboards personnalisés, qui récupère, présente et modifie les données Jira via son API.","Développement du back-end et des écrans.","En contexte agile : démos aux utilisateurs et parties prenantes, documentation technique."],"k":["NestJS","Node.js","TypeScript","Angular","PostgreSQL","Docker"]}
 ];
-document.getElementById('tl').innerHTML=xp.map(x=>`<li><div class="when">${x.w}</div><h3>${x.c}</h3><div class="role">${x.r}</div><p>${x.d}</p><details><summary>Ma contribution</summary><ul>${x.l.map(i=>`<li>${i}</li>`).join('')}</ul></details></li>`).join('');
+document.getElementById('tl').innerHTML=xp.map(x=>`<li><div class="when">${x.w}</div><h3>${x.c}</h3><div class="role">${x.r}</div><p>${x.d}</p><details><summary>Ma contribution</summary><ul>${x.l.map(i=>`<li>${i}</li>`).join('')}</ul></details><div class="tags">${x.k.map(k=>`<span>${k}</span>`).join('')}</div></li>`).join('');
 
 const root=document.documentElement,tb=document.getElementById('theme');
 const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
